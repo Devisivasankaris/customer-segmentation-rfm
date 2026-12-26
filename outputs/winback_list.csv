@@ -1,0 +1,247 @@
+customer_id,recency,frequency,monetary,r_score,f_score,m_score,segment,action
+1559,271,27,117367.82,2,5,5,Best,Loyalty reward
+660,309,18,58027.8,1,5,5,Best,Loyalty reward
+610,286,16,57094.17,2,5,5,Best,Loyalty reward
+73,273,13,51963.8,2,5,5,Best,Loyalty reward
+1629,204,8,50033.98,2,4,5,Best,Loyalty reward
+904,612,17,47345.31,1,5,5,Best,Loyalty reward
+1483,274,20,45229.33,2,5,5,Best,Loyalty reward
+891,205,14,42196.19,2,5,5,Best,Loyalty reward
+1701,290,8,38574.66,2,4,5,Best,Loyalty reward
+947,203,15,38073.89,2,5,5,Best,Loyalty reward
+1374,203,15,36978.01,2,5,5,Best,Loyalty reward
+608,242,10,36038.28,2,5,5,Best,Loyalty reward
+1511,298,11,35990.23,1,5,5,Best,Loyalty reward
+499,216,16,35598.21,2,5,5,Best,Loyalty reward
+798,221,13,33277.85,2,5,5,Best,Loyalty reward
+1763,317,12,32474.33,1,5,5,Best,Loyalty reward
+355,231,28,32063.77,2,5,5,Best,Loyalty reward
+1983,259,13,30353.69,2,5,5,Best,Loyalty reward
+929,351,18,28540.68,1,5,5,Best,Loyalty reward
+482,206,14,28529.82,2,5,5,Best,Loyalty reward
+988,204,18,27994.83,2,5,5,Best,Loyalty reward
+1912,536,5,27816.91,1,3,5,Needs attention,Limited-time reminder
+599,246,26,27255.55,2,5,5,Best,Loyalty reward
+80,329,11,26854.89,1,5,5,Best,Loyalty reward
+734,238,9,26847.43,2,4,5,Best,Loyalty reward
+390,299,19,26032.73,1,5,5,Best,Loyalty reward
+271,647,17,25672.84,1,5,5,Best,Loyalty reward
+1713,258,11,25390.14,2,5,5,Best,Loyalty reward
+1970,273,11,25102.41,2,5,5,Best,Loyalty reward
+1168,182,4,25075.48,3,3,5,Needs attention,Limited-time reminder
+1779,252,6,24935.22,2,4,5,Needs attention,Limited-time reminder
+281,281,9,24069.56,2,4,5,Best,Loyalty reward
+1286,252,16,23720.08,2,5,5,Best,Loyalty reward
+1502,298,5,23299.51,1,3,5,Needs attention,Limited-time reminder
+1699,236,6,23282.15,2,4,5,Needs attention,Limited-time reminder
+832,197,17,23210.16,2,5,5,Best,Loyalty reward
+1670,203,7,22628.1,2,4,5,Needs attention,Limited-time reminder
+1233,205,12,22280.97,2,5,5,Best,Loyalty reward
+605,251,11,21665.13,2,5,5,Best,Loyalty reward
+938,256,4,21548.03,2,3,5,Needs attention,Limited-time reminder
+547,185,11,21192.24,3,5,5,Best,Loyalty reward
+733,494,3,20769.06,1,2,5,Needs attention,Limited-time reminder
+25,329,12,19926.19,1,5,5,Best,Loyalty reward
+478,197,7,19917.79,2,4,5,Needs attention,Limited-time reminder
+700,242,4,19850.58,2,3,5,Needs attention,Limited-time reminder
+1557,188,5,19655.3,3,3,5,Needs attention,Limited-time reminder
+1812,293,8,19471.41,2,4,5,Needs attention,Limited-time reminder
+426,188,7,19297.42,3,4,5,Needs attention,Limited-time reminder
+815,351,25,19026.28,1,5,5,Best,Loyalty reward
+1204,208,10,18996.84,2,5,5,Best,Loyalty reward
+279,366,7,18858.48,1,4,5,Needs attention,Limited-time reminder
+820,697,13,18750.84,1,5,5,Needs attention,Limited-time reminder
+1055,214,7,18666.5,2,4,5,Needs attention,Limited-time reminder
+1183,339,15,18579.91,1,5,5,Best,Loyalty reward
+720,236,8,18553.8,2,4,5,Needs attention,Limited-time reminder
+1544,222,5,18391.29,2,3,5,Needs attention,Limited-time reminder
+1631,363,11,18269.02,1,5,5,Needs attention,Limited-time reminder
+1924,191,7,18026.81,2,4,5,Needs attention,Limited-time reminder
+1984,586,8,17876.57,1,4,5,Needs attention,Limited-time reminder
+37,461,19,17871.54,1,5,5,Best,Loyalty reward
+1200,350,10,17461.8,1,5,5,Needs attention,Limited-time reminder
+635,306,13,17452.31,1,5,5,Best,Loyalty reward
+1260,186,5,17407.04,3,3,5,Needs attention,Limited-time reminder
+833,191,9,17139.22,2,4,5,Best,Loyalty reward
+1560,269,4,17120.08,2,3,5,Needs attention,Limited-time reminder
+1497,469,13,16724.93,1,5,5,Needs attention,Limited-time reminder
+1815,247,19,16699.21,2,5,5,Best,Loyalty reward
+1274,200,8,16680.86,2,4,5,Needs attention,Limited-time reminder
+1174,616,10,16601.56,1,5,5,Needs attention,Limited-time reminder
+1882,302,5,16510.63,1,3,5,Needs attention,Limited-time reminder
+1731,311,8,15986.15,1,4,5,Needs attention,Limited-time reminder
+1516,251,10,15956.3,2,5,5,Needs attention,Limited-time reminder
+1314,214,9,15872.28,2,5,5,Needs attention,Limited-time reminder
+83,196,12,15817.42,2,5,5,Best,Loyalty reward
+1214,344,9,15762.59,1,4,5,Needs attention,Limited-time reminder
+1023,377,7,15717.2,1,4,5,Needs attention,Limited-time reminder
+98,676,12,15557.46,1,5,5,Needs attention,Limited-time reminder
+1608,194,4,15365.69,2,3,5,Needs attention,Limited-time reminder
+1102,281,6,15296.8,2,4,5,Needs attention,Limited-time reminder
+1676,429,12,15287.42,1,5,5,Needs attention,Limited-time reminder
+526,205,5,15222.56,2,3,5,Needs attention,Limited-time reminder
+1656,194,3,15157.65,2,2,5,Needs attention,Limited-time reminder
+1530,332,6,15142.34,1,4,5,Needs attention,Limited-time reminder
+1285,248,7,14830.29,2,4,5,Needs attention,Limited-time reminder
+885,331,13,14801.28,1,5,5,Needs attention,Limited-time reminder
+1334,183,15,14658.72,3,5,5,Best,Loyalty reward
+1501,329,3,14648.96,1,2,5,Needs attention,Limited-time reminder
+113,291,7,14646.87,2,4,5,Needs attention,Limited-time reminder
+926,198,4,14520.63,2,3,5,Needs attention,Limited-time reminder
+230,214,14,14446.82,2,5,5,Best,Loyalty reward
+1215,240,11,14380.96,2,5,5,Best,Loyalty reward
+1202,300,9,14364.04,1,4,5,Needs attention,Limited-time reminder
+1705,302,4,14320.71,1,3,5,Needs attention,Limited-time reminder
+1203,351,3,14082.95,1,2,5,Needs attention,Limited-time reminder
+1074,541,11,14032.67,1,5,5,Needs attention,Limited-time reminder
+181,444,3,13987.26,1,2,5,Needs attention,Limited-time reminder
+1167,639,10,13935.52,1,5,5,Needs attention,Limited-time reminder
+410,200,12,13905.28,2,5,5,Best,Loyalty reward
+1485,213,11,13896.74,2,5,5,Best,Loyalty reward
+455,213,5,13882.98,2,3,5,Needs attention,Limited-time reminder
+1588,263,13,13837.94,2,5,5,Best,Loyalty reward
+1391,296,12,13573.77,2,5,5,Needs attention,Limited-time reminder
+1803,186,9,13560.7,3,5,5,Needs attention,Limited-time reminder
+1409,605,10,13514.18,1,5,5,Needs attention,Limited-time reminder
+1264,323,8,13470.51,1,4,5,Needs attention,Limited-time reminder
+1853,222,9,13409.34,2,5,5,Needs attention,Limited-time reminder
+1453,201,8,13398.41,2,4,5,Needs attention,Limited-time reminder
+1880,214,12,13250.18,2,5,5,Best,Loyalty reward
+1688,247,4,13248.47,2,3,5,Needs attention,Limited-time reminder
+1161,209,8,13046.4,2,4,5,Needs attention,Limited-time reminder
+1600,203,4,12677.6,2,3,5,Needs attention,Limited-time reminder
+666,261,4,12442.45,2,3,4,Needs attention,Limited-time reminder
+501,417,4,12299.35,1,3,4,Needs attention,Limited-time reminder
+1065,228,8,12277.95,2,4,4,Needs attention,Limited-time reminder
+1719,225,13,12270.84,2,5,4,Best,Loyalty reward
+1447,353,7,12252.68,1,4,4,Needs attention,Limited-time reminder
+936,378,6,12194.92,1,4,4,Needs attention,Limited-time reminder
+927,278,10,12107.45,2,5,4,Needs attention,Limited-time reminder
+1078,264,4,12032.09,2,3,4,Needs attention,Limited-time reminder
+1702,203,2,11908.86,2,2,4,Needs attention,Limited-time reminder
+1100,306,5,11892.37,1,3,4,Needs attention,Limited-time reminder
+1510,231,6,11853.84,2,4,4,Needs attention,Limited-time reminder
+1641,653,1,11709.72,1,1,4,Needs attention,Limited-time reminder
+1724,187,4,11661.03,3,3,4,Needs attention,Limited-time reminder
+1998,303,7,11580.45,1,4,4,Needs attention,Limited-time reminder
+484,186,24,11552.7,3,5,4,Best,Loyalty reward
+1878,484,5,11529.09,1,3,4,Needs attention,Limited-time reminder
+1760,467,4,11519.74,1,3,4,Needs attention,Limited-time reminder
+609,250,8,11494.5,2,4,4,Needs attention,Limited-time reminder
+1594,194,13,11438.15,2,5,4,Best,Loyalty reward
+1910,251,4,11368.01,2,3,4,Needs attention,Limited-time reminder
+534,239,8,11339.65,2,4,4,Needs attention,Limited-time reminder
+1500,411,5,11303.13,1,3,4,Needs attention,Limited-time reminder
+464,183,5,11299.55,3,3,4,Needs attention,Limited-time reminder
+516,193,17,11280.18,2,5,4,Best,Loyalty reward
+1839,183,5,11213.82,3,3,4,Needs attention,Limited-time reminder
+1352,215,7,11172.83,2,4,4,Needs attention,Limited-time reminder
+771,277,10,11110.47,2,5,4,Needs attention,Limited-time reminder
+1521,213,6,11101.16,2,4,4,Needs attention,Limited-time reminder
+862,370,2,11043.46,1,2,4,Needs attention,Limited-time reminder
+508,225,10,11039.62,2,5,4,Needs attention,Limited-time reminder
+154,196,12,10995.14,2,5,4,Best,Loyalty reward
+729,383,6,10958.4,1,4,4,Needs attention,Limited-time reminder
+1099,188,6,10918.84,3,4,4,Needs attention,Limited-time reminder
+376,380,6,10908.07,1,4,4,Needs attention,Limited-time reminder
+1820,213,5,10847.61,2,3,4,Needs attention,Limited-time reminder
+539,186,6,10830.61,3,4,4,Needs attention,Limited-time reminder
+778,485,5,10820.05,1,3,4,Needs attention,Limited-time reminder
+231,325,18,10782.16,1,5,4,Best,Loyalty reward
+199,604,9,10731.1,1,4,4,Needs attention,Limited-time reminder
+1336,332,4,10618.76,1,3,4,Needs attention,Limited-time reminder
+1517,256,7,10565.99,2,4,4,Needs attention,Limited-time reminder
+285,220,6,10542.39,2,4,4,Needs attention,Limited-time reminder
+1126,199,10,10534.46,2,5,4,Needs attention,Limited-time reminder
+342,245,7,10454.21,2,4,4,Needs attention,Limited-time reminder
+1627,196,8,10407.17,2,4,4,Needs attention,Limited-time reminder
+1175,312,4,10295.41,1,3,4,Needs attention,Limited-time reminder
+582,461,6,10292.57,1,4,4,Needs attention,Limited-time reminder
+1088,210,7,10284.81,2,4,4,Needs attention,Limited-time reminder
+727,301,7,10226.39,1,4,4,Needs attention,Limited-time reminder
+1553,340,5,10205.57,1,3,4,Needs attention,Limited-time reminder
+1887,276,15,10168.75,2,5,4,Best,Loyalty reward
+817,304,6,10164.43,1,4,4,Needs attention,Limited-time reminder
+477,435,7,10078.26,1,4,4,Needs attention,Limited-time reminder
+107,360,5,9989.89,1,3,4,Needs attention,Limited-time reminder
+330,264,2,9859.57,2,1,4,Needs attention,Limited-time reminder
+1320,327,5,9783.4,1,3,4,Needs attention,Limited-time reminder
+1223,284,3,9668.56,2,2,4,Needs attention,Limited-time reminder
+95,276,5,9648.17,2,3,4,Needs attention,Limited-time reminder
+806,227,6,9644.55,2,4,4,Needs attention,Limited-time reminder
+219,410,6,9561.43,1,3,4,Needs attention,Limited-time reminder
+1232,197,4,9543.5,2,3,4,Needs attention,Limited-time reminder
+1947,281,5,9512.25,2,3,4,Needs attention,Limited-time reminder
+766,270,6,9369.56,2,4,4,Needs attention,Limited-time reminder
+24,223,7,9333.49,2,4,4,Needs attention,Limited-time reminder
+1828,412,8,9286.58,1,4,4,Needs attention,Limited-time reminder
+224,648,7,9236.8,1,4,4,Needs attention,Limited-time reminder
+1121,263,7,9226.46,2,4,4,Needs attention,Limited-time reminder
+1593,213,7,9216.75,2,4,4,Needs attention,Limited-time reminder
+1396,268,1,9214.09,2,1,4,Needs attention,Limited-time reminder
+317,343,4,9170.46,1,3,4,Needs attention,Limited-time reminder
+1228,259,5,9152.2,2,3,4,Needs attention,Limited-time reminder
+326,198,4,9135.86,2,3,4,Needs attention,Limited-time reminder
+562,434,4,9090.13,1,3,4,Needs attention,Limited-time reminder
+906,437,3,9042.83,1,2,4,Needs attention,Limited-time reminder
+1006,297,3,9031.35,2,2,4,Needs attention,Limited-time reminder
+593,318,2,9029.96,1,1,4,Needs attention,Limited-time reminder
+489,500,7,8926.13,1,4,4,Needs attention,Limited-time reminder
+1891,345,6,8868.69,1,4,4,Needs attention,Limited-time reminder
+1940,243,13,8842.37,2,5,4,Needs attention,Limited-time reminder
+1101,191,7,8836.28,2,4,4,Needs attention,Limited-time reminder
+457,204,9,8774.2,2,4,4,Needs attention,Limited-time reminder
+108,271,5,8771.58,2,3,4,Needs attention,Limited-time reminder
+979,418,6,8763.95,1,4,4,Needs attention,Limited-time reminder
+268,397,4,8759.52,1,2,4,Needs attention,Limited-time reminder
+127,225,9,8730.15,2,4,4,Needs attention,Limited-time reminder
+962,209,7,8663.97,2,4,4,Needs attention,Limited-time reminder
+1675,314,7,8661.73,1,4,4,Needs attention,Limited-time reminder
+128,244,6,8653.08,2,3,4,Needs attention,Limited-time reminder
+60,325,6,8636.43,1,3,4,Needs attention,Limited-time reminder
+1343,191,8,8609.55,2,4,4,Needs attention,Limited-time reminder
+21,336,5,8590.72,1,3,4,Needs attention,Limited-time reminder
+64,302,6,8571.57,1,3,4,Needs attention,Limited-time reminder
+1297,396,5,8567.13,1,3,4,Needs attention,Limited-time reminder
+1903,360,1,8547.21,1,1,4,Low engagement,Low-cost email
+1025,362,3,8501.43,1,2,4,Needs attention,Limited-time reminder
+1292,316,20,8456.12,1,5,4,Best,Loyalty reward
+379,464,9,8422.88,1,4,4,Needs attention,Limited-time reminder
+621,219,29,8341.92,2,5,4,Best,Loyalty reward
+568,292,4,8340.56,2,3,4,Needs attention,Limited-time reminder
+800,279,10,8312.57,2,5,4,Needs attention,Limited-time reminder
+741,206,2,8155.24,2,1,4,Needs attention,Limited-time reminder
+674,319,7,8073.4,1,4,4,Needs attention,Limited-time reminder
+1756,531,5,8070.41,1,3,4,Needs attention,Limited-time reminder
+951,262,4,7998.58,2,3,4,Needs attention,Limited-time reminder
+366,361,8,7951.28,1,4,4,Needs attention,Limited-time reminder
+631,226,2,7919.75,2,1,4,Needs attention,Limited-time reminder
+1592,198,7,7886.66,2,4,4,Needs attention,Limited-time reminder
+1776,614,6,7875.19,1,4,4,Needs attention,Limited-time reminder
+1520,262,7,7826.95,2,4,4,Needs attention,Limited-time reminder
+77,202,5,7789.79,2,3,4,Needs attention,Limited-time reminder
+1012,216,10,7754.96,2,5,4,Needs attention,Limited-time reminder
+1951,284,6,7754.9,2,4,4,Needs attention,Limited-time reminder
+1477,205,6,7733.47,2,4,4,Needs attention,Limited-time reminder
+1894,249,7,7732.7,2,4,4,Needs attention,Limited-time reminder
+1335,185,4,7710.79,3,3,4,Needs attention,Limited-time reminder
+1199,243,4,7699.33,2,3,4,Needs attention,Limited-time reminder
+177,345,4,7669.67,1,2,4,Needs attention,Limited-time reminder
+1081,192,4,7647.47,2,3,4,Needs attention,Limited-time reminder
+1922,292,7,7535.89,2,4,4,Needs attention,Limited-time reminder
+1985,304,4,7461.34,1,3,4,Needs attention,Limited-time reminder
+462,196,5,7362.77,2,3,4,Needs attention,Limited-time reminder
+1058,195,8,7353.46,2,4,4,Needs attention,Limited-time reminder
+1846,380,5,7314.15,1,3,4,Needs attention,Limited-time reminder
+103,271,5,7238.18,2,3,4,Needs attention,Limited-time reminder
+407,441,5,7232.11,1,3,4,Needs attention,Limited-time reminder
+878,297,7,7149.72,2,4,4,Needs attention,Limited-time reminder
+819,261,3,7120.64,2,2,4,Needs attention,Limited-time reminder
+1364,318,7,7038.21,1,4,4,Needs attention,Limited-time reminder
+752,245,1,7026.58,2,1,4,Low engagement,Low-cost email
+1696,220,4,6986.33,2,3,4,Needs attention,Limited-time reminder
+1407,441,2,6959.5,1,2,4,Needs attention,Limited-time reminder
+795,215,7,6949.32,2,4,4,Needs attention,Limited-time reminder
+892,308,5,6938.61,1,3,4,Needs attention,Limited-time reminder
+171,435,10,6902.89,1,5,4,Needs attention,Limited-time reminder
+50,269,5,6877.12,2,3,4,Needs attention,Limited-time reminder

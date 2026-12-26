@@ -1,0 +1,2001 @@
+customer_id,recency,frequency,monetary,r_score,f_score,m_score,segment,action
+1302,859,1,5488.79,1,1,3,Low engagement,Low-cost email
+1946,848,1,442.89,1,1,1,Low engagement,Low-cost email
+1904,808,1,1902.35,1,1,2,Low engagement,Low-cost email
+1476,754,3,951.85,1,2,1,Low engagement,Low-cost email
+561,726,2,5640.3,1,1,3,Needs attention,Limited-time reminder
+1108,725,3,1188.41,1,2,1,Low engagement,Low-cost email
+242,704,2,2037.1,1,1,2,Low engagement,Low-cost email
+820,697,13,18750.84,1,5,5,Needs attention,Limited-time reminder
+1725,690,3,3360.96,1,2,2,Low engagement,Low-cost email
+98,676,12,15557.46,1,5,5,Needs attention,Limited-time reminder
+1505,676,1,935.78,1,1,1,Low engagement,Low-cost email
+1085,665,2,3887.2,1,2,3,Low engagement,Low-cost email
+1948,660,1,4082.68,1,1,3,Low engagement,Low-cost email
+1641,653,1,11709.72,1,1,4,Needs attention,Limited-time reminder
+224,648,7,9236.8,1,4,4,Needs attention,Limited-time reminder
+271,647,17,25672.84,1,5,5,Best,Loyalty reward
+1063,642,2,3489.51,1,2,2,Low engagement,Low-cost email
+452,640,2,2956.42,1,1,2,Low engagement,Low-cost email
+1167,639,10,13935.52,1,5,5,Needs attention,Limited-time reminder
+1566,635,2,1282.79,1,2,1,Low engagement,Low-cost email
+663,619,6,2955.89,1,4,2,Needs attention,Limited-time reminder
+1174,616,10,16601.56,1,5,5,Needs attention,Limited-time reminder
+1776,614,6,7875.19,1,4,4,Needs attention,Limited-time reminder
+904,612,17,47345.31,1,5,5,Best,Loyalty reward
+1493,609,2,1956.59,1,2,2,Low engagement,Low-cost email
+1409,605,10,13514.18,1,5,5,Needs attention,Limited-time reminder
+199,604,9,10731.1,1,4,4,Needs attention,Limited-time reminder
+1720,603,3,1861.85,1,2,1,Low engagement,Low-cost email
+254,600,3,2033.11,1,2,2,Low engagement,Low-cost email
+318,598,2,2065.69,1,1,2,Low engagement,Low-cost email
+592,595,1,3391.77,1,1,2,Low engagement,Low-cost email
+1454,595,2,1560.79,1,2,1,Low engagement,Low-cost email
+337,591,1,409.41,1,1,1,Low engagement,Low-cost email
+1984,586,8,17876.57,1,4,5,Needs attention,Limited-time reminder
+1392,584,3,1509.71,1,2,1,Low engagement,Low-cost email
+575,582,2,698.51,1,1,1,Low engagement,Low-cost email
+1440,567,1,1909.53,1,1,2,Low engagement,Low-cost email
+1275,566,3,1837.28,1,2,1,Low engagement,Low-cost email
+345,565,4,4981.96,1,3,3,Needs attention,Limited-time reminder
+41,563,1,2138.7,1,1,2,Low engagement,Low-cost email
+135,554,1,582.35,1,1,1,Low engagement,Low-cost email
+459,553,3,2339.07,1,2,2,Low engagement,Low-cost email
+903,553,3,1447.68,1,2,1,Low engagement,Low-cost email
+1881,553,1,5114.35,1,1,3,Low engagement,Low-cost email
+423,548,1,2938.69,1,1,2,Low engagement,Low-cost email
+1074,541,11,14032.67,1,5,5,Needs attention,Limited-time reminder
+1912,536,5,27816.91,1,3,5,Needs attention,Limited-time reminder
+1756,531,5,8070.41,1,3,4,Needs attention,Limited-time reminder
+76,529,1,840.91,1,1,1,Low engagement,Low-cost email
+245,529,1,1637.91,1,1,1,Low engagement,Low-cost email
+1207,529,1,1524.71,1,1,1,Low engagement,Low-cost email
+1707,526,3,945.64,1,2,1,Low engagement,Low-cost email
+1623,523,1,1208.14,1,1,1,Low engagement,Low-cost email
+1683,522,2,2182.05,1,2,2,Low engagement,Low-cost email
+1569,518,4,5463.45,1,3,3,Needs attention,Limited-time reminder
+1888,516,1,1195.28,1,1,1,Low engagement,Low-cost email
+566,514,6,4901.35,1,4,3,Needs attention,Limited-time reminder
+144,513,1,1130.72,1,1,1,Low engagement,Low-cost email
+1841,512,3,3075.33,1,2,2,Low engagement,Low-cost email
+340,511,2,1707.77,1,1,1,Low engagement,Low-cost email
+344,510,1,1239.54,1,1,1,Low engagement,Low-cost email
+623,505,3,3102.4,1,2,2,Low engagement,Low-cost email
+1225,501,1,1260.28,1,1,1,Low engagement,Low-cost email
+1962,501,6,5392.53,1,4,3,Needs attention,Limited-time reminder
+216,500,5,4208.64,1,3,3,Needs attention,Limited-time reminder
+313,500,1,2911.77,1,1,2,Low engagement,Low-cost email
+489,500,7,8926.13,1,4,4,Needs attention,Limited-time reminder
+580,500,4,3291.33,1,3,2,Needs attention,Limited-time reminder
+412,499,1,2007.42,1,1,2,Low engagement,Low-cost email
+871,495,2,1797.2,1,2,1,Low engagement,Low-cost email
+733,494,3,20769.06,1,2,5,Needs attention,Limited-time reminder
+1913,490,1,872.71,1,1,1,Low engagement,Low-cost email
+778,485,5,10820.05,1,3,4,Needs attention,Limited-time reminder
+1878,484,5,11529.09,1,3,4,Needs attention,Limited-time reminder
+785,483,1,605.5,1,1,1,Low engagement,Low-cost email
+1834,482,2,1105.74,1,2,1,Low engagement,Low-cost email
+193,480,1,374.69,1,1,1,Low engagement,Low-cost email
+1597,480,1,919.54,1,1,1,Low engagement,Low-cost email
+1310,479,1,885.67,1,1,1,Low engagement,Low-cost email
+1094,478,1,1031.15,1,1,1,Low engagement,Low-cost email
+997,475,1,548.31,1,1,1,Low engagement,Low-cost email
+36,470,3,4378.86,1,2,3,Needs attention,Limited-time reminder
+1419,470,2,2984.21,1,2,2,Low engagement,Low-cost email
+1497,469,13,16724.93,1,5,5,Needs attention,Limited-time reminder
+1760,467,4,11519.74,1,3,4,Needs attention,Limited-time reminder
+292,465,3,1772.0,1,2,1,Low engagement,Low-cost email
+379,464,9,8422.88,1,4,4,Needs attention,Limited-time reminder
+438,464,1,1410.14,1,1,1,Low engagement,Low-cost email
+1918,464,8,4695.22,1,4,3,Needs attention,Limited-time reminder
+37,461,19,17871.54,1,5,5,Best,Loyalty reward
+582,461,6,10292.57,1,4,4,Needs attention,Limited-time reminder
+1462,460,2,3375.94,1,2,2,Low engagement,Low-cost email
+155,456,4,4008.72,1,2,3,Needs attention,Limited-time reminder
+879,456,4,5957.55,1,3,3,Needs attention,Limited-time reminder
+669,455,1,482.2,1,1,1,Low engagement,Low-cost email
+1262,454,1,183.57,1,1,1,Low engagement,Low-cost email
+262,453,1,746.17,1,1,1,Low engagement,Low-cost email
+378,453,1,1630.62,1,1,1,Low engagement,Low-cost email
+1833,453,4,3336.09,1,3,2,Needs attention,Limited-time reminder
+1342,452,1,1777.86,1,1,1,Low engagement,Low-cost email
+33,449,3,4805.03,1,2,3,Needs attention,Limited-time reminder
+905,449,1,506.71,1,1,1,Low engagement,Low-cost email
+1479,447,2,3735.49,1,2,2,Low engagement,Low-cost email
+1809,445,1,866.53,1,1,1,Low engagement,Low-cost email
+181,444,3,13987.26,1,2,5,Needs attention,Limited-time reminder
+966,442,1,327.47,1,1,1,Low engagement,Low-cost email
+407,441,5,7232.11,1,3,4,Needs attention,Limited-time reminder
+1407,441,2,6959.5,1,2,4,Needs attention,Limited-time reminder
+275,439,1,969.6,1,1,1,Low engagement,Low-cost email
+748,439,1,1626.62,1,1,1,Low engagement,Low-cost email
+1854,439,5,4562.45,1,3,3,Needs attention,Limited-time reminder
+978,438,1,6513.63,1,1,3,Low engagement,Low-cost email
+1543,438,1,855.21,1,1,1,Low engagement,Low-cost email
+906,437,3,9042.83,1,2,4,Needs attention,Limited-time reminder
+1030,437,1,712.51,1,1,1,Low engagement,Low-cost email
+171,435,10,6902.89,1,5,4,Needs attention,Limited-time reminder
+477,435,7,10078.26,1,4,4,Needs attention,Limited-time reminder
+538,434,3,2057.24,1,2,2,Low engagement,Low-cost email
+562,434,4,9090.13,1,3,4,Needs attention,Limited-time reminder
+1263,433,1,700.34,1,1,1,Low engagement,Low-cost email
+808,432,1,1839.25,1,1,1,Low engagement,Low-cost email
+1704,431,2,1902.24,1,2,2,Low engagement,Low-cost email
+812,430,4,5146.69,1,3,3,Needs attention,Limited-time reminder
+1676,429,12,15287.42,1,5,5,Needs attention,Limited-time reminder
+943,428,1,4968.9,1,1,3,Low engagement,Low-cost email
+1655,423,1,1316.5,1,1,1,Low engagement,Low-cost email
+594,422,2,1418.17,1,1,1,Low engagement,Low-cost email
+1444,422,4,6140.71,1,3,3,Needs attention,Limited-time reminder
+485,421,2,1470.32,1,1,1,Low engagement,Low-cost email
+1231,421,1,1136.81,1,1,1,Low engagement,Low-cost email
+1694,421,1,423.49,1,1,1,Low engagement,Low-cost email
+1942,420,1,3053.46,1,1,2,Low engagement,Low-cost email
+702,419,1,3146.13,1,1,2,Low engagement,Low-cost email
+979,418,6,8763.95,1,4,4,Needs attention,Limited-time reminder
+501,417,4,12299.35,1,3,4,Needs attention,Limited-time reminder
+901,416,3,1516.96,1,2,1,Low engagement,Low-cost email
+1604,416,1,830.44,1,1,1,Low engagement,Low-cost email
+1648,416,5,4843.45,1,3,3,Needs attention,Limited-time reminder
+650,415,4,2659.67,1,3,2,Needs attention,Limited-time reminder
+1993,415,2,1844.74,1,2,1,Low engagement,Low-cost email
+1042,414,1,2071.57,1,1,2,Low engagement,Low-cost email
+1828,412,8,9286.58,1,4,4,Needs attention,Limited-time reminder
+1089,411,1,2123.16,1,1,2,Low engagement,Low-cost email
+1500,411,5,11303.13,1,3,4,Needs attention,Limited-time reminder
+219,410,6,9561.43,1,3,4,Needs attention,Limited-time reminder
+456,410,2,966.88,1,1,1,Low engagement,Low-cost email
+298,409,7,2815.46,1,4,2,Needs attention,Limited-time reminder
+446,409,1,872.57,1,1,1,Low engagement,Low-cost email
+557,409,1,6817.04,1,1,3,Low engagement,Low-cost email
+1931,409,2,1927.75,1,2,2,Low engagement,Low-cost email
+1875,407,5,2091.5,1,3,2,Needs attention,Limited-time reminder
+1468,404,1,412.6,1,1,1,Low engagement,Low-cost email
+866,402,2,3668.4,1,2,2,Low engagement,Low-cost email
+1583,402,1,5166.69,1,1,3,Low engagement,Low-cost email
+1944,400,1,2164.44,1,1,2,Low engagement,Low-cost email
+764,399,2,4156.27,1,1,3,Low engagement,Low-cost email
+251,398,1,1093.0,1,1,1,Low engagement,Low-cost email
+258,397,3,5748.72,1,2,3,Needs attention,Limited-time reminder
+268,397,4,8759.52,1,2,4,Needs attention,Limited-time reminder
+350,396,1,953.09,1,1,1,Low engagement,Low-cost email
+705,396,2,1651.7,1,1,1,Low engagement,Low-cost email
+1297,396,5,8567.13,1,3,4,Needs attention,Limited-time reminder
+630,395,6,2367.55,1,4,2,Needs attention,Limited-time reminder
+1035,395,1,1737.37,1,1,1,Low engagement,Low-cost email
+1311,393,3,4449.55,1,2,3,Needs attention,Limited-time reminder
+1197,392,1,811.78,1,1,1,Low engagement,Low-cost email
+1967,392,1,1126.6,1,1,1,Low engagement,Low-cost email
+274,391,1,1462.43,1,1,1,Low engagement,Low-cost email
+970,391,12,6019.23,1,5,3,Needs attention,Limited-time reminder
+217,389,1,4794.53,1,1,3,Low engagement,Low-cost email
+558,388,2,2603.6,1,1,2,Low engagement,Low-cost email
+12,387,3,4876.97,1,2,3,Needs attention,Limited-time reminder
+715,387,1,886.5,1,1,1,Low engagement,Low-cost email
+152,386,3,3456.0,1,2,2,Needs attention,Limited-time reminder
+1220,385,1,324.51,1,1,1,Low engagement,Low-cost email
+1313,385,1,2353.44,1,1,2,Low engagement,Low-cost email
+1816,385,3,4742.99,1,2,3,Needs attention,Limited-time reminder
+729,383,6,10958.4,1,4,4,Needs attention,Limited-time reminder
+1010,383,4,3196.11,1,3,2,Needs attention,Limited-time reminder
+1066,383,2,2847.78,1,2,2,Low engagement,Low-cost email
+1898,383,1,3079.37,1,1,2,Low engagement,Low-cost email
+1016,382,5,6302.91,1,3,3,Needs attention,Limited-time reminder
+1072,381,1,879.12,1,1,1,Low engagement,Low-cost email
+376,380,6,10908.07,1,4,4,Needs attention,Limited-time reminder
+899,380,1,1333.62,1,1,1,Low engagement,Low-cost email
+1846,380,5,7314.15,1,3,4,Needs attention,Limited-time reminder
+118,379,1,931.53,1,1,1,Low engagement,Low-cost email
+1722,379,1,587.32,1,1,1,Low engagement,Low-cost email
+936,378,6,12194.92,1,4,4,Needs attention,Limited-time reminder
+1092,378,1,1038.35,1,1,1,Low engagement,Low-cost email
+1773,378,3,4254.36,1,2,3,Needs attention,Limited-time reminder
+1885,378,1,628.79,1,1,1,Low engagement,Low-cost email
+305,377,2,2701.05,1,1,2,Low engagement,Low-cost email
+1023,377,7,15717.2,1,4,5,Needs attention,Limited-time reminder
+300,375,4,3520.99,1,3,2,Needs attention,Limited-time reminder
+732,375,2,3181.99,1,1,2,Low engagement,Low-cost email
+776,375,4,3183.44,1,3,2,Needs attention,Limited-time reminder
+1417,375,2,4655.02,1,2,3,Low engagement,Low-cost email
+651,373,1,1855.12,1,1,1,Low engagement,Low-cost email
+1736,373,1,2454.18,1,1,2,Low engagement,Low-cost email
+920,372,3,6782.66,1,2,3,Needs attention,Limited-time reminder
+256,371,1,536.1,1,1,1,Low engagement,Low-cost email
+1504,371,2,2772.5,1,2,2,Low engagement,Low-cost email
+862,370,2,11043.46,1,2,4,Needs attention,Limited-time reminder
+468,369,7,6265.66,1,4,3,Needs attention,Limited-time reminder
+525,369,12,5997.44,1,5,3,Needs attention,Limited-time reminder
+1153,369,1,883.51,1,1,1,Low engagement,Low-cost email
+1318,369,5,4134.17,1,3,3,Needs attention,Limited-time reminder
+201,368,1,1932.68,1,1,2,Low engagement,Low-cost email
+1018,367,1,1087.75,1,1,1,Low engagement,Low-cost email
+1628,367,2,2380.71,1,2,2,Low engagement,Low-cost email
+1851,367,3,3025.78,1,2,2,Low engagement,Low-cost email
+247,366,2,1268.88,1,1,1,Low engagement,Low-cost email
+279,366,7,18858.48,1,4,5,Needs attention,Limited-time reminder
+20,364,1,333.95,1,1,1,Low engagement,Low-cost email
+1631,363,11,18269.02,1,5,5,Needs attention,Limited-time reminder
+1807,363,5,4713.17,1,3,3,Needs attention,Limited-time reminder
+321,362,1,1136.32,1,1,1,Low engagement,Low-cost email
+633,362,1,1131.14,1,1,1,Low engagement,Low-cost email
+1025,362,3,8501.43,1,2,4,Needs attention,Limited-time reminder
+1171,362,3,1269.33,1,2,1,Low engagement,Low-cost email
+1236,362,1,1107.31,1,1,1,Low engagement,Low-cost email
+366,361,8,7951.28,1,4,4,Needs attention,Limited-time reminder
+1745,361,3,3014.76,1,2,2,Low engagement,Low-cost email
+107,360,5,9989.89,1,3,4,Needs attention,Limited-time reminder
+1903,360,1,8547.21,1,1,4,Low engagement,Low-cost email
+875,359,2,1477.46,1,2,1,Low engagement,Low-cost email
+1038,359,2,4066.58,1,2,3,Low engagement,Low-cost email
+1541,359,1,2149.08,1,1,2,Low engagement,Low-cost email
+510,358,1,2091.88,1,1,2,Low engagement,Low-cost email
+512,358,4,2236.43,1,3,2,Low engagement,Low-cost email
+603,358,2,1609.25,1,1,1,Low engagement,Low-cost email
+1535,358,2,1514.7,1,2,1,Low engagement,Low-cost email
+847,357,1,1539.31,1,1,1,Low engagement,Low-cost email
+1279,357,3,3795.36,1,2,2,Needs attention,Limited-time reminder
+312,356,1,2116.43,1,1,2,Low engagement,Low-cost email
+1488,356,1,1842.0,1,1,1,Low engagement,Low-cost email
+1952,356,1,847.9,1,1,1,Low engagement,Low-cost email
+531,355,1,573.91,1,1,1,Low engagement,Low-cost email
+755,354,2,2418.02,1,1,2,Low engagement,Low-cost email
+850,354,1,1605.7,1,1,1,Low engagement,Low-cost email
+1796,354,3,898.37,1,2,1,Low engagement,Low-cost email
+912,353,4,3597.2,1,3,2,Needs attention,Limited-time reminder
+1447,353,7,12252.68,1,4,4,Needs attention,Limited-time reminder
+1138,352,3,3184.99,1,2,2,Low engagement,Low-cost email
+1306,352,1,2292.74,1,1,2,Low engagement,Low-cost email
+148,351,8,5576.28,1,4,3,Needs attention,Limited-time reminder
+374,351,1,5062.38,1,1,3,Low engagement,Low-cost email
+815,351,25,19026.28,1,5,5,Best,Loyalty reward
+925,351,8,4342.17,1,4,3,Needs attention,Limited-time reminder
+929,351,18,28540.68,1,5,5,Best,Loyalty reward
+1203,351,3,14082.95,1,2,5,Needs attention,Limited-time reminder
+276,350,1,757.02,1,1,1,Low engagement,Low-cost email
+1200,350,10,17461.8,1,5,5,Needs attention,Limited-time reminder
+1083,349,1,3195.88,1,1,2,Low engagement,Low-cost email
+1519,349,1,1163.77,1,1,1,Low engagement,Low-cost email
+309,348,9,5076.32,1,4,3,Needs attention,Limited-time reminder
+450,348,8,5382.81,1,4,3,Needs attention,Limited-time reminder
+1159,348,2,1348.11,1,2,1,Low engagement,Low-cost email
+1351,348,1,1984.4,1,1,2,Low engagement,Low-cost email
+1836,348,1,1589.44,1,1,1,Low engagement,Low-cost email
+717,347,2,2109.89,1,1,2,Low engagement,Low-cost email
+1014,347,1,1510.19,1,1,1,Low engagement,Low-cost email
+1871,347,2,2342.56,1,2,2,Low engagement,Low-cost email
+708,346,2,1189.51,1,1,1,Low engagement,Low-cost email
+177,345,4,7669.67,1,2,4,Needs attention,Limited-time reminder
+1891,345,6,8868.69,1,4,4,Needs attention,Limited-time reminder
+1214,344,9,15762.59,1,4,5,Needs attention,Limited-time reminder
+1602,344,1,2149.89,1,1,2,Low engagement,Low-cost email
+317,343,4,9170.46,1,3,4,Needs attention,Limited-time reminder
+1424,343,1,3142.14,1,1,2,Low engagement,Low-cost email
+395,342,3,3409.82,1,2,2,Needs attention,Limited-time reminder
+574,341,1,1193.98,1,1,1,Low engagement,Low-cost email
+725,341,12,6349.17,1,5,3,Needs attention,Limited-time reminder
+1002,341,2,4266.13,1,2,3,Low engagement,Low-cost email
+481,340,1,1444.02,1,1,1,Low engagement,Low-cost email
+624,340,2,4753.02,1,1,3,Low engagement,Low-cost email
+1515,340,2,3645.45,1,2,2,Low engagement,Low-cost email
+1553,340,5,10205.57,1,3,4,Needs attention,Limited-time reminder
+1926,340,2,1884.86,1,2,2,Low engagement,Low-cost email
+1183,339,15,18579.91,1,5,5,Best,Loyalty reward
+134,338,5,2058.31,1,3,2,Needs attention,Limited-time reminder
+255,338,1,672.5,1,1,1,Low engagement,Low-cost email
+818,338,2,4864.44,1,2,3,Low engagement,Low-cost email
+1267,338,2,3023.68,1,2,2,Low engagement,Low-cost email
+728,337,1,1703.01,1,1,1,Low engagement,Low-cost email
+1716,337,3,6788.75,1,2,3,Needs attention,Limited-time reminder
+21,336,5,8590.72,1,3,4,Needs attention,Limited-time reminder
+1575,336,1,1081.29,1,1,1,Low engagement,Low-cost email
+1363,335,1,761.3,1,1,1,Low engagement,Low-cost email
+335,334,7,4256.71,1,4,3,Needs attention,Limited-time reminder
+1227,334,9,5517.95,1,4,3,Needs attention,Limited-time reminder
+713,333,3,1532.56,1,2,1,Low engagement,Low-cost email
+863,333,4,3158.49,1,3,2,Needs attention,Limited-time reminder
+81,332,3,2413.68,1,2,2,Low engagement,Low-cost email
+248,332,1,443.16,1,1,1,Low engagement,Low-cost email
+343,332,1,956.52,1,1,1,Low engagement,Low-cost email
+442,332,3,4865.08,1,2,3,Needs attention,Limited-time reminder
+507,332,2,1842.79,1,1,1,Low engagement,Low-cost email
+838,332,4,4572.65,1,3,3,Needs attention,Limited-time reminder
+1336,332,4,10618.76,1,3,4,Needs attention,Limited-time reminder
+1530,332,6,15142.34,1,4,5,Needs attention,Limited-time reminder
+458,331,4,4122.9,1,3,3,Needs attention,Limited-time reminder
+885,331,13,14801.28,1,5,5,Needs attention,Limited-time reminder
+1689,331,1,1583.6,1,1,1,Low engagement,Low-cost email
+1900,330,2,1550.85,1,2,1,Low engagement,Low-cost email
+25,329,12,19926.19,1,5,5,Best,Loyalty reward
+71,329,2,750.34,1,1,1,Low engagement,Low-cost email
+80,329,11,26854.89,1,5,5,Best,Loyalty reward
+161,329,2,862.73,1,1,1,Low engagement,Low-cost email
+1501,329,3,14648.96,1,2,5,Needs attention,Limited-time reminder
+1788,329,1,2509.9,1,1,2,Low engagement,Low-cost email
+14,327,3,1652.83,1,2,1,Low engagement,Low-cost email
+243,327,3,5187.88,1,2,3,Needs attention,Limited-time reminder
+1017,327,2,3593.42,1,2,2,Low engagement,Low-cost email
+1320,327,5,9783.4,1,3,4,Needs attention,Limited-time reminder
+1104,326,2,1655.14,1,2,1,Low engagement,Low-cost email
+1733,326,1,1030.69,1,1,1,Low engagement,Low-cost email
+60,325,6,8636.43,1,3,4,Needs attention,Limited-time reminder
+231,325,18,10782.16,1,5,4,Best,Loyalty reward
+496,325,2,2754.12,1,1,2,Low engagement,Low-cost email
+601,325,3,4399.79,1,2,3,Needs attention,Limited-time reminder
+854,325,2,701.02,1,2,1,Low engagement,Low-cost email
+1057,325,2,1768.65,1,2,1,Low engagement,Low-cost email
+1508,324,2,2068.16,1,2,2,Low engagement,Low-cost email
+75,323,2,2192.36,1,1,2,Low engagement,Low-cost email
+203,323,9,4620.22,1,4,3,Needs attention,Limited-time reminder
+469,323,10,5204.85,1,5,3,Needs attention,Limited-time reminder
+836,323,5,2872.51,1,3,2,Needs attention,Limited-time reminder
+1264,323,8,13470.51,1,4,5,Needs attention,Limited-time reminder
+1461,322,1,1364.22,1,1,1,Low engagement,Low-cost email
+419,321,3,2466.14,1,2,2,Low engagement,Low-cost email
+439,321,2,1084.1,1,1,1,Low engagement,Low-cost email
+876,321,4,3307.29,1,3,2,Needs attention,Limited-time reminder
+950,321,1,1314.69,1,1,1,Low engagement,Low-cost email
+955,321,2,1450.6,1,2,1,Low engagement,Low-cost email
+712,320,3,3401.84,1,2,2,Needs attention,Limited-time reminder
+674,319,7,8073.4,1,4,4,Needs attention,Limited-time reminder
+593,318,2,9029.96,1,1,4,Needs attention,Limited-time reminder
+1364,318,7,7038.21,1,4,4,Needs attention,Limited-time reminder
+1546,318,5,6386.4,1,3,3,Needs attention,Limited-time reminder
+556,317,1,1524.37,1,1,1,Low engagement,Low-cost email
+829,317,6,4033.65,1,4,3,Needs attention,Limited-time reminder
+1266,317,1,389.82,1,1,1,Low engagement,Low-cost email
+1763,317,12,32474.33,1,5,5,Best,Loyalty reward
+1292,316,20,8456.12,1,5,4,Best,Loyalty reward
+837,315,1,798.26,1,1,1,Low engagement,Low-cost email
+1120,315,1,1559.47,1,1,1,Low engagement,Low-cost email
+1675,314,7,8661.73,1,4,4,Needs attention,Limited-time reminder
+59,313,2,2724.49,1,1,2,Low engagement,Low-cost email
+542,313,1,5163.37,1,1,3,Low engagement,Low-cost email
+1345,313,2,6427.19,1,2,3,Needs attention,Limited-time reminder
+194,312,2,2405.05,1,1,2,Low engagement,Low-cost email
+1175,312,4,10295.41,1,3,4,Needs attention,Limited-time reminder
+1731,311,8,15986.15,1,4,5,Needs attention,Limited-time reminder
+743,310,1,1126.31,1,1,1,Low engagement,Low-cost email
+1011,310,1,1165.33,1,1,1,Low engagement,Low-cost email
+1047,310,1,1752.88,1,1,1,Low engagement,Low-cost email
+1550,310,1,1344.01,1,1,1,Low engagement,Low-cost email
+1842,310,1,1061.43,1,1,1,Low engagement,Low-cost email
+58,309,1,632.47,1,1,1,Low engagement,Low-cost email
+290,309,1,1199.98,1,1,1,Low engagement,Low-cost email
+362,309,1,3071.58,1,1,2,Low engagement,Low-cost email
+660,309,18,58027.8,1,5,5,Best,Loyalty reward
+1427,309,1,978.99,1,1,1,Low engagement,Low-cost email
+892,308,5,6938.61,1,3,4,Needs attention,Limited-time reminder
+1242,308,1,1540.6,1,1,1,Low engagement,Low-cost email
+1863,308,1,795.49,1,1,1,Low engagement,Low-cost email
+86,307,4,4411.38,1,2,3,Needs attention,Limited-time reminder
+1997,307,2,613.84,1,2,1,Low engagement,Low-cost email
+133,306,3,990.36,1,2,1,Low engagement,Low-cost email
+420,306,2,1920.06,1,1,2,Low engagement,Low-cost email
+635,306,13,17452.31,1,5,5,Best,Loyalty reward
+1100,306,5,11892.37,1,3,4,Needs attention,Limited-time reminder
+222,305,1,1848.9,1,1,1,Low engagement,Low-cost email
+396,305,3,4203.38,1,2,3,Needs attention,Limited-time reminder
+817,304,6,10164.43,1,4,4,Needs attention,Limited-time reminder
+1985,304,4,7461.34,1,3,4,Needs attention,Limited-time reminder
+277,303,1,4850.65,1,1,3,Low engagement,Low-cost email
+569,303,1,1172.36,1,1,1,Low engagement,Low-cost email
+628,303,1,1199.36,1,1,1,Low engagement,Low-cost email
+1998,303,7,11580.45,1,4,4,Needs attention,Limited-time reminder
+64,302,6,8571.57,1,3,4,Needs attention,Limited-time reminder
+1022,302,2,4756.64,1,2,3,Low engagement,Low-cost email
+1705,302,4,14320.71,1,3,5,Needs attention,Limited-time reminder
+1882,302,5,16510.63,1,3,5,Needs attention,Limited-time reminder
+227,301,1,5490.59,1,1,3,Low engagement,Low-cost email
+579,301,6,4656.8,1,4,3,Needs attention,Limited-time reminder
+598,301,1,466.15,1,1,1,Low engagement,Low-cost email
+727,301,7,10226.39,1,4,4,Needs attention,Limited-time reminder
+1202,300,9,14364.04,1,4,5,Needs attention,Limited-time reminder
+132,299,4,4862.11,1,2,3,Needs attention,Limited-time reminder
+204,299,1,1447.79,1,1,1,Low engagement,Low-cost email
+390,299,19,26032.73,1,5,5,Best,Loyalty reward
+596,299,7,5851.97,1,4,3,Needs attention,Limited-time reminder
+1096,299,1,1682.54,1,1,1,Low engagement,Low-cost email
+548,298,3,2014.27,1,2,2,Low engagement,Low-cost email
+1229,298,2,3708.81,1,2,2,Low engagement,Low-cost email
+1502,298,5,23299.51,1,3,5,Needs attention,Limited-time reminder
+1511,298,11,35990.23,1,5,5,Best,Loyalty reward
+878,297,7,7149.72,2,4,4,Needs attention,Limited-time reminder
+1006,297,3,9031.35,2,2,4,Needs attention,Limited-time reminder
+967,296,2,1635.02,2,2,1,Low engagement,Low-cost email
+1391,296,12,13573.77,2,5,5,Needs attention,Limited-time reminder
+1964,296,3,5580.63,2,2,3,Needs attention,Limited-time reminder
+1054,295,3,1825.2,2,2,1,Low engagement,Low-cost email
+1832,295,2,829.83,2,2,1,Low engagement,Low-cost email
+165,294,2,2064.46,2,1,2,Low engagement,Low-cost email
+1824,294,4,5707.24,2,3,3,Needs attention,Limited-time reminder
+1935,294,2,5828.9,2,2,3,Needs attention,Limited-time reminder
+16,293,2,2062.16,2,1,2,Low engagement,Low-cost email
+1618,293,5,3465.3,2,3,2,Needs attention,Limited-time reminder
+1812,293,8,19471.41,2,4,5,Needs attention,Limited-time reminder
+239,292,2,1051.99,2,1,1,Low engagement,Low-cost email
+568,292,4,8340.56,2,3,4,Needs attention,Limited-time reminder
+916,292,3,1288.92,2,2,1,Low engagement,Low-cost email
+1906,292,1,3255.34,2,1,2,Low engagement,Low-cost email
+1922,292,7,7535.89,2,4,4,Needs attention,Limited-time reminder
+4,291,2,3883.82,2,1,3,Low engagement,Low-cost email
+113,291,7,14646.87,2,4,5,Needs attention,Limited-time reminder
+1961,291,2,2689.24,2,2,2,Low engagement,Low-cost email
+117,290,1,1486.33,2,1,1,Low engagement,Low-cost email
+1490,290,4,3986.77,2,3,3,Needs attention,Limited-time reminder
+1701,290,8,38574.66,2,4,5,Best,Loyalty reward
+167,289,1,1373.52,2,1,1,Low engagement,Low-cost email
+1348,289,1,2612.25,2,1,2,Low engagement,Low-cost email
+1481,289,5,3720.49,2,3,2,Needs attention,Limited-time reminder
+528,288,1,1394.88,2,1,1,Low engagement,Low-cost email
+793,288,7,5018.23,2,4,3,Needs attention,Limited-time reminder
+897,288,3,3108.84,2,2,2,Low engagement,Low-cost email
+518,287,1,1785.6,2,1,1,Low engagement,Low-cost email
+1080,287,6,5170.47,2,4,3,Needs attention,Limited-time reminder
+1769,287,6,5359.36,2,4,3,Needs attention,Limited-time reminder
+610,286,16,57094.17,2,5,5,Best,Loyalty reward
+685,286,2,2020.95,2,1,2,Low engagement,Low-cost email
+816,286,3,3065.9,2,2,2,Low engagement,Low-cost email
+823,286,5,4391.63,2,3,3,Needs attention,Limited-time reminder
+1223,284,3,9668.56,2,2,4,Needs attention,Limited-time reminder
+1305,284,3,5809.44,2,2,3,Needs attention,Limited-time reminder
+1892,284,4,1788.49,2,3,1,Low engagement,Low-cost email
+1951,284,6,7754.9,2,4,4,Needs attention,Limited-time reminder
+187,283,2,1769.07,2,1,1,Low engagement,Low-cost email
+1380,283,3,2587.0,2,2,2,Low engagement,Low-cost email
+57,282,3,2497.77,2,2,2,Low engagement,Low-cost email
+281,281,9,24069.56,2,4,5,Best,Loyalty reward
+1102,281,6,15296.8,2,4,5,Needs attention,Limited-time reminder
+1866,281,1,2389.84,2,1,2,Low engagement,Low-cost email
+1947,281,5,9512.25,2,3,4,Needs attention,Limited-time reminder
+1533,280,7,6140.51,2,4,3,Needs attention,Limited-time reminder
+1672,280,3,2571.3,2,2,2,Low engagement,Low-cost email
+800,279,10,8312.57,2,5,4,Needs attention,Limited-time reminder
+1764,279,2,1320.17,2,2,1,Low engagement,Low-cost email
+927,278,10,12107.45,2,5,4,Needs attention,Limited-time reminder
+1742,278,2,4577.09,2,2,3,Low engagement,Low-cost email
+392,277,1,5672.23,2,1,3,Low engagement,Low-cost email
+771,277,10,11110.47,2,5,4,Needs attention,Limited-time reminder
+1327,277,1,702.2,2,1,1,Low engagement,Low-cost email
+95,276,5,9648.17,2,3,4,Needs attention,Limited-time reminder
+840,276,1,2136.1,2,1,2,Low engagement,Low-cost email
+1117,276,1,1344.02,2,1,1,Low engagement,Low-cost email
+1276,276,1,1021.04,2,1,1,Low engagement,Low-cost email
+1887,276,15,10168.75,2,5,4,Best,Loyalty reward
+1015,275,2,2592.23,2,2,2,Low engagement,Low-cost email
+1332,275,2,2441.78,2,2,2,Low engagement,Low-cost email
+1483,274,20,45229.33,2,5,5,Best,Loyalty reward
+1741,274,1,690.56,2,1,1,Low engagement,Low-cost email
+73,273,13,51963.8,2,5,5,Best,Loyalty reward
+694,273,4,4156.67,2,3,3,Needs attention,Limited-time reminder
+1044,273,2,2699.75,2,2,2,Low engagement,Low-cost email
+1717,273,1,618.25,2,1,1,Low engagement,Low-cost email
+1970,273,11,25102.41,2,5,5,Best,Loyalty reward
+1661,272,2,1554.43,2,2,1,Low engagement,Low-cost email
+103,271,5,7238.18,2,3,4,Needs attention,Limited-time reminder
+108,271,5,8771.58,2,3,4,Needs attention,Limited-time reminder
+1559,271,27,117367.82,2,5,5,Best,Loyalty reward
+411,270,1,1941.35,2,1,2,Low engagement,Low-cost email
+766,270,6,9369.56,2,4,4,Needs attention,Limited-time reminder
+1259,270,2,1287.94,2,2,1,Low engagement,Low-cost email
+50,269,5,6877.12,2,3,4,Needs attention,Limited-time reminder
+449,269,9,6452.44,2,4,3,Needs attention,Limited-time reminder
+745,269,2,2842.44,2,1,2,Low engagement,Low-cost email
+846,269,3,2487.4,2,2,2,Low engagement,Low-cost email
+1362,269,1,1174.07,2,1,1,Low engagement,Low-cost email
+1560,269,4,17120.08,2,3,5,Needs attention,Limited-time reminder
+643,268,2,4646.63,2,1,3,Low engagement,Low-cost email
+709,268,4,5029.85,2,3,3,Needs attention,Limited-time reminder
+1188,268,2,1530.29,2,2,1,Low engagement,Low-cost email
+1344,268,1,704.83,2,1,1,Low engagement,Low-cost email
+1396,268,1,9214.09,2,1,4,Needs attention,Limited-time reminder
+1861,268,1,596.18,2,1,1,Low engagement,Low-cost email
+1144,267,1,1055.85,2,1,1,Low engagement,Low-cost email
+1277,267,3,740.75,2,2,1,Low engagement,Low-cost email
+1432,267,4,1907.8,2,3,2,Low engagement,Low-cost email
+467,266,6,5344.46,2,4,3,Needs attention,Limited-time reminder
+1966,265,5,3883.41,2,3,3,Needs attention,Limited-time reminder
+330,264,2,9859.57,2,1,4,Needs attention,Limited-time reminder
+1078,264,4,12032.09,2,3,4,Needs attention,Limited-time reminder
+1383,264,2,3588.81,2,2,2,Low engagement,Low-cost email
+1936,264,2,3159.59,2,2,2,Low engagement,Low-cost email
+584,263,1,669.75,2,1,1,Low engagement,Low-cost email
+645,263,2,2373.59,2,1,2,Low engagement,Low-cost email
+1121,263,7,9226.46,2,4,4,Needs attention,Limited-time reminder
+1588,263,13,13837.94,2,5,5,Best,Loyalty reward
+47,262,1,1318.48,2,1,1,Low engagement,Low-cost email
+951,262,4,7998.58,2,3,4,Needs attention,Limited-time reminder
+1520,262,7,7826.95,2,4,4,Needs attention,Limited-time reminder
+1542,262,2,2854.98,2,2,2,Low engagement,Low-cost email
+666,261,4,12442.45,2,3,4,Needs attention,Limited-time reminder
+819,261,3,7120.64,2,2,4,Needs attention,Limited-time reminder
+638,260,3,3377.1,2,2,2,Needs attention,Limited-time reminder
+1222,260,4,5671.75,2,3,3,Needs attention,Limited-time reminder
+1187,259,1,1437.33,2,1,1,Low engagement,Low-cost email
+1228,259,5,9152.2,2,3,4,Needs attention,Limited-time reminder
+1917,259,1,2943.81,2,1,2,Low engagement,Low-cost email
+1983,259,13,30353.69,2,5,5,Best,Loyalty reward
+120,258,1,449.8,2,1,1,Low engagement,Low-cost email
+711,258,2,3181.43,2,1,2,Low engagement,Low-cost email
+1651,258,3,3691.5,2,2,2,Needs attention,Limited-time reminder
+1713,258,11,25390.14,2,5,5,Best,Loyalty reward
+18,257,3,3251.72,2,2,2,Needs attention,Limited-time reminder
+1684,257,2,742.2,2,2,1,Low engagement,Low-cost email
+310,256,7,5895.52,2,4,3,Needs attention,Limited-time reminder
+653,256,3,2712.46,2,2,2,Low engagement,Low-cost email
+938,256,4,21548.03,2,3,5,Needs attention,Limited-time reminder
+961,256,3,1886.72,2,2,2,Low engagement,Low-cost email
+1170,256,3,2390.36,2,2,2,Low engagement,Low-cost email
+1517,256,7,10565.99,2,4,4,Needs attention,Limited-time reminder
+1359,255,3,5898.99,2,2,3,Needs attention,Limited-time reminder
+494,254,3,1341.03,2,2,1,Low engagement,Low-cost email
+1837,254,3,4889.22,2,2,3,Needs attention,Limited-time reminder
+1879,254,2,912.85,2,2,1,Low engagement,Low-cost email
+352,253,3,4208.73,2,2,3,Needs attention,Limited-time reminder
+1145,253,6,6007.61,2,4,3,Needs attention,Limited-time reminder
+1397,253,2,2035.94,2,2,2,Low engagement,Low-cost email
+404,252,2,4184.79,2,1,3,Low engagement,Low-cost email
+606,252,4,3624.75,2,3,2,Needs attention,Limited-time reminder
+1286,252,16,23720.08,2,5,5,Best,Loyalty reward
+1721,252,2,1711.68,2,2,1,Low engagement,Low-cost email
+1779,252,6,24935.22,2,4,5,Needs attention,Limited-time reminder
+1955,252,4,3596.76,2,3,2,Needs attention,Limited-time reminder
+29,251,1,1434.35,2,1,1,Low engagement,Low-cost email
+605,251,11,21665.13,2,5,5,Best,Loyalty reward
+881,251,1,1970.57,2,1,2,Low engagement,Low-cost email
+1005,251,2,2552.14,2,2,2,Low engagement,Low-cost email
+1060,251,2,909.77,2,2,1,Low engagement,Low-cost email
+1516,251,10,15956.3,2,5,5,Needs attention,Limited-time reminder
+1910,251,4,11368.01,2,3,4,Needs attention,Limited-time reminder
+3,250,1,783.26,2,1,1,Low engagement,Low-cost email
+7,250,2,1389.02,2,1,1,Low engagement,Low-cost email
+609,250,8,11494.5,2,4,4,Needs attention,Limited-time reminder
+1372,250,1,854.85,2,1,1,Low engagement,Low-cost email
+1416,250,1,2219.53,2,1,2,Low engagement,Low-cost email
+1730,250,4,4798.81,2,3,3,Needs attention,Limited-time reminder
+212,249,1,1156.19,2,1,1,Low engagement,Low-cost email
+797,249,2,1675.86,2,1,1,Low engagement,Low-cost email
+1271,249,3,2463.59,2,2,2,Low engagement,Low-cost email
+1894,249,7,7732.7,2,4,4,Needs attention,Limited-time reminder
+1285,248,7,14830.29,2,4,5,Needs attention,Limited-time reminder
+51,247,3,4704.07,2,2,3,Needs attention,Limited-time reminder
+119,247,2,4071.61,2,1,3,Low engagement,Low-cost email
+175,247,1,1418.68,2,1,1,Low engagement,Low-cost email
+1688,247,4,13248.47,2,3,5,Needs attention,Limited-time reminder
+1815,247,19,16699.21,2,5,5,Best,Loyalty reward
+599,246,26,27255.55,2,5,5,Best,Loyalty reward
+342,245,7,10454.21,2,4,4,Needs attention,Limited-time reminder
+752,245,1,7026.58,2,1,4,Low engagement,Low-cost email
+1212,245,3,1373.76,2,2,1,Low engagement,Low-cost email
+1522,245,3,6508.82,2,2,3,Needs attention,Limited-time reminder
+61,244,2,2403.62,2,1,2,Low engagement,Low-cost email
+128,244,6,8653.08,2,3,4,Needs attention,Limited-time reminder
+1199,243,4,7699.33,2,3,4,Needs attention,Limited-time reminder
+1940,243,13,8842.37,2,5,4,Needs attention,Limited-time reminder
+608,242,10,36038.28,2,5,5,Best,Loyalty reward
+700,242,4,19850.58,2,3,5,Needs attention,Limited-time reminder
+867,242,4,3280.85,2,3,2,Needs attention,Limited-time reminder
+1217,242,6,6631.68,2,4,3,Needs attention,Limited-time reminder
+30,241,2,1946.54,2,1,2,Low engagement,Low-cost email
+93,241,1,791.99,2,1,1,Low engagement,Low-cost email
+445,241,6,5471.01,2,4,3,Needs attention,Limited-time reminder
+1423,241,4,5867.04,2,3,3,Needs attention,Limited-time reminder
+1761,241,3,2917.64,2,2,2,Low engagement,Low-cost email
+1215,240,11,14380.96,2,5,5,Best,Loyalty reward
+237,239,4,2999.31,2,2,2,Needs attention,Limited-time reminder
+534,239,8,11339.65,2,4,4,Needs attention,Limited-time reminder
+652,239,6,4684.58,2,4,3,Needs attention,Limited-time reminder
+1969,239,6,2363.58,2,4,2,Needs attention,Limited-time reminder
+65,238,4,4583.01,2,2,3,Needs attention,Limited-time reminder
+654,238,2,856.31,2,1,1,Low engagement,Low-cost email
+734,238,9,26847.43,2,4,5,Best,Loyalty reward
+786,238,5,3554.22,2,3,2,Needs attention,Limited-time reminder
+1568,238,7,6786.61,2,4,3,Needs attention,Limited-time reminder
+1805,238,4,3083.77,2,3,2,Needs attention,Limited-time reminder
+205,237,3,3345.29,2,2,2,Needs attention,Limited-time reminder
+716,237,6,5304.77,2,4,3,Needs attention,Limited-time reminder
+714,236,1,1134.54,2,1,1,Low engagement,Low-cost email
+720,236,8,18553.8,2,4,5,Needs attention,Limited-time reminder
+1699,236,6,23282.15,2,4,5,Needs attention,Limited-time reminder
+1224,235,2,1291.5,2,2,1,Low engagement,Low-cost email
+1570,235,2,4120.92,2,2,3,Low engagement,Low-cost email
+1624,235,1,1163.37,2,1,1,Low engagement,Low-cost email
+102,234,1,5307.6,2,1,3,Low engagement,Low-cost email
+463,234,3,2152.85,2,2,2,Low engagement,Low-cost email
+1219,234,2,4442.48,2,2,3,Low engagement,Low-cost email
+1239,234,2,1662.78,2,2,1,Low engagement,Low-cost email
+1874,234,2,1106.97,2,2,1,Low engagement,Low-cost email
+519,233,2,1395.1,2,1,1,Low engagement,Low-cost email
+1646,233,2,3320.24,2,2,2,Low engagement,Low-cost email
+1463,232,3,3710.73,2,2,2,Needs attention,Limited-time reminder
+244,231,2,1602.57,2,1,1,Low engagement,Low-cost email
+355,231,28,32063.77,2,5,5,Best,Loyalty reward
+773,231,3,3918.79,2,2,3,Needs attention,Limited-time reminder
+1079,231,2,1835.1,2,2,1,Low engagement,Low-cost email
+1337,231,6,2507.42,2,4,2,Needs attention,Limited-time reminder
+1510,231,6,11853.84,2,4,4,Needs attention,Limited-time reminder
+97,230,4,1901.26,2,2,2,Low engagement,Low-cost email
+166,230,5,4438.16,2,3,3,Needs attention,Limited-time reminder
+1176,230,4,1819.62,2,3,1,Low engagement,Low-cost email
+502,229,1,1578.81,2,1,1,Low engagement,Low-cost email
+409,228,7,3835.44,2,4,3,Needs attention,Limited-time reminder
+1065,228,8,12277.95,2,4,4,Needs attention,Limited-time reminder
+1415,228,2,1386.72,2,2,1,Low engagement,Low-cost email
+1625,228,1,1066.11,2,1,1,Low engagement,Low-cost email
+1991,228,5,4178.55,2,3,3,Needs attention,Limited-time reminder
+549,227,5,2164.21,2,3,2,Needs attention,Limited-time reminder
+806,227,6,9644.55,2,4,4,Needs attention,Limited-time reminder
+1954,227,4,5126.04,2,3,3,Needs attention,Limited-time reminder
+228,226,3,1217.53,2,2,1,Low engagement,Low-cost email
+405,226,1,1680.41,2,1,1,Low engagement,Low-cost email
+631,226,2,7919.75,2,1,4,Needs attention,Limited-time reminder
+1137,226,1,2815.39,2,1,2,Low engagement,Low-cost email
+1611,226,1,518.43,2,1,1,Low engagement,Low-cost email
+127,225,9,8730.15,2,4,4,Needs attention,Limited-time reminder
+508,225,10,11039.62,2,5,4,Needs attention,Limited-time reminder
+572,225,2,838.13,2,1,1,Low engagement,Low-cost email
+738,225,1,484.54,2,1,1,Low engagement,Low-cost email
+924,225,2,1975.37,2,2,2,Low engagement,Low-cost email
+1087,225,2,2853.08,2,2,2,Low engagement,Low-cost email
+1173,225,3,4289.46,2,2,3,Needs attention,Limited-time reminder
+1443,225,3,1955.83,2,2,2,Low engagement,Low-cost email
+1719,225,13,12270.84,2,5,4,Best,Loyalty reward
+287,224,3,6178.23,2,2,3,Needs attention,Limited-time reminder
+1250,224,2,5009.39,2,2,3,Needs attention,Limited-time reminder
+1572,224,7,4517.79,2,4,3,Needs attention,Limited-time reminder
+24,223,7,9333.49,2,4,4,Needs attention,Limited-time reminder
+900,223,3,5341.76,2,2,3,Needs attention,Limited-time reminder
+1056,223,5,5601.33,2,3,3,Needs attention,Limited-time reminder
+1823,223,2,1148.13,2,2,1,Low engagement,Low-cost email
+284,222,1,3714.64,2,1,2,Low engagement,Low-cost email
+1544,222,5,18391.29,2,3,5,Needs attention,Limited-time reminder
+1596,222,1,820.99,2,1,1,Low engagement,Low-cost email
+1853,222,9,13409.34,2,5,5,Needs attention,Limited-time reminder
+2000,222,2,4316.08,2,2,3,Low engagement,Low-cost email
+123,221,1,2218.06,2,1,2,Low engagement,Low-cost email
+662,221,7,6197.18,2,4,3,Needs attention,Limited-time reminder
+798,221,13,33277.85,2,5,5,Best,Loyalty reward
+1284,221,4,3482.26,2,3,2,Needs attention,Limited-time reminder
+1329,221,1,752.89,2,1,1,Low engagement,Low-cost email
+31,220,1,1842.52,2,1,1,Low engagement,Low-cost email
+285,220,6,10542.39,2,4,4,Needs attention,Limited-time reminder
+348,220,1,845.82,2,1,1,Low engagement,Low-cost email
+1696,220,4,6986.33,2,3,4,Needs attention,Limited-time reminder
+116,219,1,3973.5,2,1,3,Low engagement,Low-cost email
+375,219,4,6611.87,2,3,3,Needs attention,Limited-time reminder
+399,219,2,1393.82,2,1,1,Low engagement,Low-cost email
+621,219,29,8341.92,2,5,4,Best,Loyalty reward
+1633,219,3,3883.37,2,2,3,Needs attention,Limited-time reminder
+66,218,2,3200.17,2,1,2,Low engagement,Low-cost email
+1915,218,2,2045.82,2,2,2,Low engagement,Low-cost email
+536,217,3,1991.46,2,2,2,Low engagement,Low-cost email
+697,217,1,296.35,2,1,1,Low engagement,Low-cost email
+1189,217,1,1213.12,2,1,1,Low engagement,Low-cost email
+1387,217,1,464.95,2,1,1,Low engagement,Low-cost email
+1388,217,1,731.48,2,1,1,Low engagement,Low-cost email
+1798,217,1,907.07,2,1,1,Low engagement,Low-cost email
+499,216,16,35598.21,2,5,5,Best,Loyalty reward
+995,216,4,4641.35,2,3,3,Needs attention,Limited-time reminder
+1012,216,10,7754.96,2,5,4,Needs attention,Limited-time reminder
+649,215,3,6222.58,2,2,3,Needs attention,Limited-time reminder
+795,215,7,6949.32,2,4,4,Needs attention,Limited-time reminder
+1352,215,7,11172.83,2,4,4,Needs attention,Limited-time reminder
+1726,215,2,2432.5,2,2,2,Low engagement,Low-cost email
+230,214,14,14446.82,2,5,5,Best,Loyalty reward
+1055,214,7,18666.5,2,4,5,Needs attention,Limited-time reminder
+1114,214,3,990.37,2,2,1,Low engagement,Low-cost email
+1314,214,9,15872.28,2,5,5,Needs attention,Limited-time reminder
+1844,214,3,973.53,2,2,1,Low engagement,Low-cost email
+1880,214,12,13250.18,2,5,5,Best,Loyalty reward
+455,213,5,13882.98,2,3,5,Needs attention,Limited-time reminder
+681,213,3,750.84,2,2,1,Low engagement,Low-cost email
+699,213,3,4723.6,2,2,3,Needs attention,Limited-time reminder
+1485,213,11,13896.74,2,5,5,Best,Loyalty reward
+1521,213,6,11101.16,2,4,4,Needs attention,Limited-time reminder
+1593,213,7,9216.75,2,4,4,Needs attention,Limited-time reminder
+1820,213,5,10847.61,2,3,4,Needs attention,Limited-time reminder
+874,212,3,2316.92,2,2,2,Low engagement,Low-cost email
+246,211,2,2057.7,2,1,2,Low engagement,Low-cost email
+365,211,2,1378.18,2,1,1,Low engagement,Low-cost email
+372,211,3,4309.96,2,2,3,Needs attention,Limited-time reminder
+391,210,4,6285.62,2,3,3,Needs attention,Limited-time reminder
+740,210,1,1823.27,2,1,1,Low engagement,Low-cost email
+828,210,2,1500.35,2,2,1,Low engagement,Low-cost email
+1088,210,7,10284.81,2,4,4,Needs attention,Limited-time reminder
+1868,210,3,1117.71,2,2,1,Low engagement,Low-cost email
+15,209,1,1795.23,2,1,1,Low engagement,Low-cost email
+173,209,8,5187.4,2,4,3,Needs attention,Limited-time reminder
+917,209,2,1701.1,2,2,1,Low engagement,Low-cost email
+962,209,7,8663.97,2,4,4,Needs attention,Limited-time reminder
+1068,209,3,5981.06,2,2,3,Needs attention,Limited-time reminder
+1161,209,8,13046.4,2,4,5,Needs attention,Limited-time reminder
+1489,209,5,3181.98,2,3,2,Needs attention,Limited-time reminder
+830,208,3,5141.97,2,2,3,Needs attention,Limited-time reminder
+1204,208,10,18996.84,2,5,5,Best,Loyalty reward
+1394,208,4,4766.82,2,3,3,Needs attention,Limited-time reminder
+1873,208,9,5036.36,2,5,3,Needs attention,Limited-time reminder
+1659,207,2,1787.51,2,2,1,Low engagement,Low-cost email
+1925,207,2,1710.34,2,2,1,Low engagement,Low-cost email
+307,206,1,919.18,2,1,1,Low engagement,Low-cost email
+482,206,14,28529.82,2,5,5,Best,Loyalty reward
+741,206,2,8155.24,2,1,4,Needs attention,Limited-time reminder
+1603,206,2,2485.51,2,2,2,Low engagement,Low-cost email
+1819,206,5,6447.14,2,3,3,Needs attention,Limited-time reminder
+394,205,7,3788.51,2,4,2,Needs attention,Limited-time reminder
+526,205,5,15222.56,2,3,5,Needs attention,Limited-time reminder
+891,205,14,42196.19,2,5,5,Best,Loyalty reward
+1233,205,12,22280.97,2,5,5,Best,Loyalty reward
+1477,205,6,7733.47,2,4,4,Needs attention,Limited-time reminder
+1768,205,2,4631.6,2,2,3,Low engagement,Low-cost email
+1989,205,3,3015.66,2,2,2,Low engagement,Low-cost email
+457,204,9,8774.2,2,4,4,Needs attention,Limited-time reminder
+551,204,1,1723.03,2,1,1,Low engagement,Low-cost email
+988,204,18,27994.83,2,5,5,Best,Loyalty reward
+1629,204,8,50033.98,2,4,5,Best,Loyalty reward
+265,203,5,4743.46,2,3,3,Needs attention,Limited-time reminder
+563,203,3,3965.0,2,2,3,Needs attention,Limited-time reminder
+604,203,3,3714.46,2,2,2,Needs attention,Limited-time reminder
+947,203,15,38073.89,2,5,5,Best,Loyalty reward
+1061,203,1,1137.96,2,1,1,Low engagement,Low-cost email
+1374,203,15,36978.01,2,5,5,Best,Loyalty reward
+1600,203,4,12677.6,2,3,5,Needs attention,Limited-time reminder
+1670,203,7,22628.1,2,4,5,Needs attention,Limited-time reminder
+1702,203,2,11908.86,2,2,4,Needs attention,Limited-time reminder
+77,202,5,7789.79,2,3,4,Needs attention,Limited-time reminder
+1698,202,2,3376.62,2,2,2,Low engagement,Low-cost email
+1033,201,11,6847.04,2,5,3,Needs attention,Limited-time reminder
+1165,201,3,2965.81,2,2,2,Low engagement,Low-cost email
+1453,201,8,13398.41,2,4,5,Needs attention,Limited-time reminder
+410,200,12,13905.28,2,5,5,Best,Loyalty reward
+739,200,5,2735.34,2,3,2,Needs attention,Limited-time reminder
+1274,200,8,16680.86,2,4,5,Needs attention,Limited-time reminder
+583,199,1,1558.25,2,1,1,Low engagement,Low-cost email
+1126,199,10,10534.46,2,5,4,Needs attention,Limited-time reminder
+1862,199,5,4541.24,2,3,3,Needs attention,Limited-time reminder
+10,198,3,1297.97,2,2,1,Low engagement,Low-cost email
+326,198,4,9135.86,2,3,4,Needs attention,Limited-time reminder
+414,198,5,6565.02,2,3,3,Needs attention,Limited-time reminder
+926,198,4,14520.63,2,3,5,Needs attention,Limited-time reminder
+1592,198,7,7886.66,2,4,4,Needs attention,Limited-time reminder
+1972,198,5,2914.67,2,3,2,Needs attention,Limited-time reminder
+478,197,7,19917.79,2,4,5,Needs attention,Limited-time reminder
+544,197,2,1800.92,2,1,1,Low engagement,Low-cost email
+832,197,17,23210.16,2,5,5,Best,Loyalty reward
+1232,197,4,9543.5,2,3,4,Needs attention,Limited-time reminder
+1849,197,3,2309.88,2,2,2,Low engagement,Low-cost email
+83,196,12,15817.42,2,5,5,Best,Loyalty reward
+154,196,12,10995.14,2,5,4,Best,Loyalty reward
+462,196,5,7362.77,2,3,4,Needs attention,Limited-time reminder
+1076,196,2,2852.73,2,2,2,Low engagement,Low-cost email
+1627,196,8,10407.17,2,4,4,Needs attention,Limited-time reminder
+1748,196,5,6263.46,2,3,3,Needs attention,Limited-time reminder
+293,195,5,824.15,2,3,1,Low engagement,Low-cost email
+1058,195,8,7353.46,2,4,4,Needs attention,Limited-time reminder
+1794,195,2,2250.3,2,2,2,Low engagement,Low-cost email
+1150,194,4,3510.69,2,3,2,Needs attention,Limited-time reminder
+1338,194,1,626.42,2,1,1,Low engagement,Low-cost email
+1594,194,13,11438.15,2,5,4,Best,Loyalty reward
+1608,194,4,15365.69,2,3,5,Needs attention,Limited-time reminder
+1656,194,3,15157.65,2,2,5,Needs attention,Limited-time reminder
+516,193,17,11280.18,2,5,4,Best,Loyalty reward
+1876,193,1,3196.17,2,1,2,Low engagement,Low-cost email
+159,192,2,1310.63,2,1,1,Low engagement,Low-cost email
+1081,192,4,7647.47,2,3,4,Needs attention,Limited-time reminder
+206,191,1,1421.11,2,1,1,Low engagement,Low-cost email
+316,191,1,3649.1,2,1,2,Low engagement,Low-cost email
+500,191,1,464.71,2,1,1,Low engagement,Low-cost email
+554,191,4,2291.69,2,3,2,Needs attention,Limited-time reminder
+667,191,2,1848.15,2,1,1,Low engagement,Low-cost email
+807,191,9,4516.41,2,4,3,Needs attention,Limited-time reminder
+833,191,9,17139.22,2,4,5,Best,Loyalty reward
+1101,191,7,8836.28,2,4,4,Needs attention,Limited-time reminder
+1109,191,4,2549.28,2,3,2,Needs attention,Limited-time reminder
+1343,191,8,8609.55,2,4,4,Needs attention,Limited-time reminder
+1924,191,7,18026.81,2,4,5,Needs attention,Limited-time reminder
+1258,190,2,3602.41,2,2,2,Low engagement,Low-cost email
+1315,190,3,6342.94,2,2,3,Needs attention,Limited-time reminder
+1456,190,4,4790.1,2,3,3,Needs attention,Limited-time reminder
+1177,189,3,5537.19,2,2,3,Needs attention,Limited-time reminder
+1346,189,2,3963.3,2,2,3,Low engagement,Low-cost email
+1586,189,3,6538.8,2,2,3,Needs attention,Limited-time reminder
+1872,189,2,2398.55,2,2,2,Low engagement,Low-cost email
+185,188,5,1509.05,2,3,1,Low engagement,Low-cost email
+426,188,7,19297.42,3,4,5,Needs attention,Limited-time reminder
+787,188,10,4558.78,3,5,3,Needs attention,Limited-time reminder
+898,188,3,6352.25,3,2,3,Needs attention,Limited-time reminder
+958,188,4,4594.26,3,3,3,Needs attention,Limited-time reminder
+1086,188,1,163.0,3,1,1,Low engagement,Low-cost email
+1099,188,6,10918.84,3,4,4,Needs attention,Limited-time reminder
+1557,188,5,19655.3,3,3,5,Needs attention,Limited-time reminder
+801,187,2,1950.97,3,1,2,Low engagement,Low-cost email
+1166,187,6,3174.79,3,4,2,Needs attention,Limited-time reminder
+1390,187,3,1548.66,3,2,1,Low engagement,Low-cost email
+1469,187,4,3408.55,3,3,2,Needs attention,Limited-time reminder
+1724,187,4,11661.03,3,3,4,Needs attention,Limited-time reminder
+130,186,4,6821.86,3,2,3,Needs attention,Limited-time reminder
+137,186,2,791.02,3,1,1,Low engagement,Low-cost email
+484,186,24,11552.7,3,5,4,Best,Loyalty reward
+539,186,6,10830.61,3,4,4,Needs attention,Limited-time reminder
+805,186,10,3060.07,3,5,2,Needs attention,Limited-time reminder
+861,186,3,3738.87,3,2,2,Needs attention,Limited-time reminder
+1021,186,2,4213.51,3,2,3,Low engagement,Low-cost email
+1260,186,5,17407.04,3,3,5,Needs attention,Limited-time reminder
+1613,186,4,3202.34,3,3,2,Needs attention,Limited-time reminder
+1803,186,9,13560.7,3,5,5,Needs attention,Limited-time reminder
+1826,186,3,5112.89,3,2,3,Needs attention,Limited-time reminder
+547,185,11,21192.24,3,5,5,Best,Loyalty reward
+683,185,10,5991.9,3,5,3,Needs attention,Limited-time reminder
+1095,185,3,2706.33,3,2,2,Low engagement,Low-cost email
+1335,185,4,7710.79,3,3,4,Needs attention,Limited-time reminder
+704,184,2,2980.61,3,1,2,Low engagement,Low-cost email
+1027,184,7,6097.0,3,4,3,Needs attention,Limited-time reminder
+1441,184,4,2300.64,3,3,2,Needs attention,Limited-time reminder
+1916,184,2,917.77,3,2,1,Low engagement,Low-cost email
+234,183,3,772.19,3,2,1,Low engagement,Low-cost email
+339,183,6,5203.72,3,4,3,Needs attention,Limited-time reminder
+464,183,5,11299.55,3,3,4,Needs attention,Limited-time reminder
+546,183,2,1942.15,3,1,2,Low engagement,Low-cost email
+973,183,9,3896.95,3,4,3,Needs attention,Limited-time reminder
+1334,183,15,14658.72,3,5,5,Best,Loyalty reward
+1839,183,5,11213.82,3,3,4,Needs attention,Limited-time reminder
+1902,183,1,332.74,3,1,1,Low engagement,Low-cost email
+627,182,7,6592.2,3,4,3,Needs attention,Limited-time reminder
+790,182,2,4700.35,3,1,3,Low engagement,Low-cost email
+1168,182,4,25075.48,3,3,5,Needs attention,Limited-time reminder
+1735,182,1,1935.53,3,1,2,Low engagement,Low-cost email
+1859,182,1,133.89,3,1,1,Low engagement,Low-cost email
+149,181,1,1142.78,3,1,1,Low engagement,Low-cost email
+311,181,2,2272.04,3,1,2,Low engagement,Low-cost email
+1205,181,1,1728.78,3,1,1,Low engagement,Low-cost email
+1806,181,1,1017.66,3,1,1,Low engagement,Low-cost email
+110,180,6,5538.68,3,3,3,Needs attention,Limited-time reminder
+835,180,1,833.01,3,1,1,Low engagement,Low-cost email
+1071,180,9,6270.67,3,4,3,Needs attention,Limited-time reminder
+296,179,4,2326.12,3,3,2,Needs attention,Limited-time reminder
+772,179,4,7594.31,3,3,4,Needs attention,Limited-time reminder
+981,179,7,10110.29,3,4,4,Needs attention,Limited-time reminder
+1674,179,3,1923.0,3,2,2,Low engagement,Low-cost email
+1909,179,5,3772.64,3,3,2,Needs attention,Limited-time reminder
+35,178,1,1354.49,3,1,1,Low engagement,Low-cost email
+851,178,9,26312.29,3,4,5,Best,Loyalty reward
+1381,178,12,57585.68,3,5,5,Best,Loyalty reward
+1686,178,1,1213.79,3,1,1,Low engagement,Low-cost email
+351,177,10,11988.16,3,5,4,Best,Loyalty reward
+1201,177,2,1728.59,3,2,1,Low engagement,Low-cost email
+1640,177,4,7074.58,3,3,4,Needs attention,Limited-time reminder
+1789,177,3,2171.02,3,2,2,Low engagement,Low-cost email
+90,176,4,7805.93,3,2,4,Needs attention,Limited-time reminder
+434,176,2,2928.69,3,1,2,Low engagement,Low-cost email
+749,176,11,14218.82,3,5,5,Best,Loyalty reward
+856,176,13,43491.73,3,5,5,Best,Loyalty reward
+889,176,2,2864.65,3,2,2,Low engagement,Low-cost email
+1062,176,4,5897.28,3,3,3,Needs attention,Limited-time reminder
+1075,176,1,1204.13,3,1,1,Low engagement,Low-cost email
+92,175,2,647.29,3,1,1,Low engagement,Low-cost email
+195,175,5,7432.97,3,3,4,Needs attention,Limited-time reminder
+517,175,5,9618.85,3,3,4,Needs attention,Limited-time reminder
+907,175,7,4768.31,3,4,3,Needs attention,Limited-time reminder
+1554,175,5,10149.83,3,3,4,Needs attention,Limited-time reminder
+1577,175,4,3124.25,3,3,2,Needs attention,Limited-time reminder
+1786,175,4,2865.28,3,3,2,Needs attention,Limited-time reminder
+78,174,11,32511.58,3,5,5,Best,Loyalty reward
+273,174,10,30037.78,3,5,5,Best,Loyalty reward
+768,174,3,5416.27,3,2,3,Needs attention,Limited-time reminder
+1034,174,4,7542.85,3,3,4,Needs attention,Limited-time reminder
+1527,174,3,3809.18,3,2,3,Needs attention,Limited-time reminder
+1653,174,2,3735.48,3,2,2,Low engagement,Low-cost email
+1757,174,2,597.92,3,2,1,Low engagement,Low-cost email
+1814,174,5,2322.46,3,3,2,Needs attention,Limited-time reminder
+483,173,4,1425.01,3,3,1,Low engagement,Low-cost email
+125,172,1,344.42,3,1,1,Low engagement,Low-cost email
+433,172,1,2181.8,3,1,2,Low engagement,Low-cost email
+887,172,1,711.12,3,1,1,Low engagement,Low-cost email
+923,172,3,1339.85,3,2,1,Low engagement,Low-cost email
+1247,172,12,25402.6,3,5,5,Best,Loyalty reward
+1283,172,5,1346.59,3,3,1,Low engagement,Low-cost email
+1307,172,5,5232.12,3,3,3,Needs attention,Limited-time reminder
+1990,172,7,3069.03,3,4,2,Needs attention,Limited-time reminder
+104,171,1,446.23,3,1,1,Low engagement,Low-cost email
+182,171,7,5069.06,3,4,3,Needs attention,Limited-time reminder
+480,171,2,1016.09,3,1,1,Low engagement,Low-cost email
+1442,171,4,9841.07,3,3,4,Needs attention,Limited-time reminder
+1751,171,4,4589.03,3,3,3,Needs attention,Limited-time reminder
+1804,171,4,18753.58,3,3,5,Needs attention,Limited-time reminder
+223,170,4,3334.8,3,2,2,Needs attention,Limited-time reminder
+1549,170,13,13300.27,3,5,5,Best,Loyalty reward
+1801,170,3,5901.11,3,2,3,Needs attention,Limited-time reminder
+1847,170,1,1187.43,3,1,1,Low engagement,Low-cost email
+5,169,3,2079.49,3,2,2,Low engagement,Low-cost email
+124,169,7,9041.25,3,4,4,Needs attention,Limited-time reminder
+325,169,5,9841.39,3,3,4,Needs attention,Limited-time reminder
+402,169,5,9057.83,3,3,4,Needs attention,Limited-time reminder
+408,169,15,14188.41,3,5,5,Best,Loyalty reward
+860,169,2,1273.98,3,2,1,Low engagement,Low-cost email
+930,169,10,6277.63,3,5,3,Needs attention,Limited-time reminder
+937,169,1,1231.41,3,1,1,Low engagement,Low-cost email
+1749,169,3,1661.58,3,2,1,Low engagement,Low-cost email
+238,168,6,6736.2,3,3,3,Needs attention,Limited-time reminder
+634,168,25,27524.69,3,5,5,Best,Loyalty reward
+742,168,1,1034.69,3,1,1,Low engagement,Low-cost email
+990,168,2,2968.88,3,2,2,Low engagement,Low-cost email
+1240,168,10,20129.64,3,5,5,Best,Loyalty reward
+1331,168,1,1750.36,3,1,1,Low engagement,Low-cost email
+1531,168,13,13251.51,3,5,5,Best,Loyalty reward
+1920,168,7,21176.54,3,4,5,Best,Loyalty reward
+1981,168,8,8688.1,3,4,4,Needs attention,Limited-time reminder
+497,167,4,7270.05,3,3,4,Needs attention,Limited-time reminder
+535,167,16,43234.05,3,5,5,Best,Loyalty reward
+597,167,4,3894.83,3,3,3,Needs attention,Limited-time reminder
+949,167,3,2785.11,3,2,2,Low engagement,Low-cost email
+1009,167,12,13330.67,3,5,5,Best,Loyalty reward
+537,166,6,3021.97,3,4,2,Needs attention,Limited-time reminder
+679,166,1,1591.39,3,1,1,Low engagement,Low-cost email
+779,166,9,23070.67,3,4,5,Best,Loyalty reward
+1013,166,2,13305.86,3,2,5,Needs attention,Limited-time reminder
+1181,166,5,5717.33,3,3,3,Needs attention,Limited-time reminder
+9,165,2,1959.63,3,1,2,Low engagement,Low-cost email
+406,165,5,3905.47,3,3,3,Needs attention,Limited-time reminder
+447,165,11,3598.2,3,5,2,Needs attention,Limited-time reminder
+935,165,12,4043.42,3,5,3,Needs attention,Limited-time reminder
+974,165,4,6339.05,3,3,3,Needs attention,Limited-time reminder
+13,164,4,2839.91,3,2,2,Needs attention,Limited-time reminder
+46,164,2,2093.47,3,1,2,Low engagement,Low-cost email
+164,164,3,10831.8,3,2,4,Needs attention,Limited-time reminder
+1090,164,18,7019.22,3,5,4,Best,Loyalty reward
+1621,164,4,7105.24,3,3,4,Needs attention,Limited-time reminder
+1663,164,5,2902.22,3,3,2,Needs attention,Limited-time reminder
+44,163,27,25992.79,3,5,5,Best,Loyalty reward
+385,163,2,9942.23,3,1,4,Needs attention,Limited-time reminder
+552,163,7,2604.68,3,4,2,Needs attention,Limited-time reminder
+765,163,3,3050.01,3,2,2,Low engagement,Low-cost email
+810,163,12,20761.17,3,5,5,Best,Loyalty reward
+910,163,4,9805.82,3,3,4,Needs attention,Limited-time reminder
+1382,163,13,17848.73,3,5,5,Best,Loyalty reward
+264,162,9,26206.14,3,4,5,Best,Loyalty reward
+291,162,5,13358.78,3,3,5,Needs attention,Limited-time reminder
+349,162,5,13486.77,3,3,5,Needs attention,Limited-time reminder
+722,162,5,7123.71,3,3,4,Needs attention,Limited-time reminder
+777,162,2,1668.18,3,1,1,Low engagement,Low-cost email
+1401,162,3,2275.1,3,2,2,Low engagement,Low-cost email
+1589,162,4,9649.51,3,3,4,Needs attention,Limited-time reminder
+1810,162,5,9618.94,3,3,4,Needs attention,Limited-time reminder
+368,161,9,8252.71,3,4,4,Needs attention,Limited-time reminder
+398,161,6,5432.99,3,4,3,Needs attention,Limited-time reminder
+465,161,6,15699.5,3,4,5,Needs attention,Limited-time reminder
+980,161,4,2423.53,3,3,2,Needs attention,Limited-time reminder
+1743,161,3,13174.57,3,2,5,Needs attention,Limited-time reminder
+750,160,2,5100.44,3,1,3,Needs attention,Limited-time reminder
+976,160,1,2522.84,3,1,2,Low engagement,Low-cost email
+1001,160,1,1069.8,3,1,1,Low engagement,Low-cost email
+1746,160,5,2958.36,3,3,2,Needs attention,Limited-time reminder
+1995,160,2,6316.76,3,2,3,Needs attention,Limited-time reminder
+52,159,4,5621.21,3,2,3,Needs attention,Limited-time reminder
+89,159,7,6579.59,3,4,3,Needs attention,Limited-time reminder
+1045,159,11,9059.99,3,5,4,Best,Loyalty reward
+1673,159,1,1650.47,3,1,1,Low engagement,Low-cost email
+1723,159,1,328.13,3,1,1,Low engagement,Low-cost email
+1771,159,5,6545.59,3,3,3,Needs attention,Limited-time reminder
+466,158,2,1121.28,3,1,1,Low engagement,Low-cost email
+724,158,14,12042.21,3,5,4,Best,Loyalty reward
+886,158,4,10164.91,3,3,4,Needs attention,Limited-time reminder
+1908,158,7,2674.25,3,4,2,Needs attention,Limited-time reminder
+163,157,5,2130.81,3,3,2,Needs attention,Limited-time reminder
+595,157,6,7218.92,3,4,4,Needs attention,Limited-time reminder
+825,157,2,1540.92,3,2,1,Low engagement,Low-cost email
+1412,157,4,6139.07,3,3,3,Needs attention,Limited-time reminder
+1923,157,6,4838.38,3,4,3,Needs attention,Limited-time reminder
+214,156,6,8953.6,3,3,4,Needs attention,Limited-time reminder
+314,156,4,4432.29,3,3,3,Needs attention,Limited-time reminder
+1287,156,7,5161.69,3,4,3,Needs attention,Limited-time reminder
+1703,156,3,5602.04,3,2,3,Needs attention,Limited-time reminder
+1937,156,8,12530.57,3,4,5,Needs attention,Limited-time reminder
+88,155,5,5311.77,3,3,3,Needs attention,Limited-time reminder
+156,155,4,1264.5,3,2,1,Low engagement,Low-cost email
+620,155,6,8312.31,3,4,4,Needs attention,Limited-time reminder
+707,155,3,729.82,3,2,1,Low engagement,Low-cost email
+1711,155,1,633.09,3,1,1,Low engagement,Low-cost email
+323,154,15,24615.46,3,5,5,Best,Loyalty reward
+944,154,4,3878.84,3,3,3,Needs attention,Limited-time reminder
+1403,154,8,17522.45,3,4,5,Best,Loyalty reward
+1587,154,17,23820.05,3,5,5,Best,Loyalty reward
+1654,154,1,893.47,3,1,1,Low engagement,Low-cost email
+28,153,6,12260.87,3,3,4,Needs attention,Limited-time reminder
+143,153,32,90665.76,3,5,5,Best,Loyalty reward
+415,153,5,23256.45,3,3,5,Needs attention,Limited-time reminder
+1155,153,7,6779.43,3,4,3,Needs attention,Limited-time reminder
+1426,153,4,5236.64,3,3,3,Needs attention,Limited-time reminder
+1473,153,4,3262.04,3,3,2,Needs attention,Limited-time reminder
+332,152,5,2519.13,3,3,2,Needs attention,Limited-time reminder
+432,152,4,2832.28,3,3,2,Needs attention,Limited-time reminder
+511,152,5,4813.88,3,3,3,Needs attention,Limited-time reminder
+590,152,2,5414.13,3,1,3,Needs attention,Limited-time reminder
+661,152,2,2193.9,3,1,2,Low engagement,Low-cost email
+1082,152,5,11436.95,3,3,4,Needs attention,Limited-time reminder
+1269,152,11,10040.86,3,5,4,Best,Loyalty reward
+1289,152,5,9264.12,3,3,4,Needs attention,Limited-time reminder
+1395,152,10,5571.46,3,5,3,Needs attention,Limited-time reminder
+1545,152,6,4086.23,3,4,3,Needs attention,Limited-time reminder
+1728,152,5,4401.9,3,3,3,Needs attention,Limited-time reminder
+675,151,1,1816.7,3,1,1,Low engagement,Low-cost email
+744,151,6,23176.42,3,4,5,Best,Loyalty reward
+1988,151,10,5635.56,3,5,3,Needs attention,Limited-time reminder
+218,150,6,5614.28,3,3,3,Needs attention,Limited-time reminder
+646,150,3,3466.39,3,2,2,Needs attention,Limited-time reminder
+1211,150,1,347.93,3,1,1,Low engagement,Low-cost email
+1349,150,3,5354.12,3,2,3,Needs attention,Limited-time reminder
+1353,150,6,7284.38,3,4,4,Needs attention,Limited-time reminder
+492,149,15,14670.8,3,5,5,Best,Loyalty reward
+723,149,9,20437.31,3,4,5,Best,Loyalty reward
+811,149,4,9295.65,3,3,4,Needs attention,Limited-time reminder
+1113,149,2,639.48,3,2,1,Low engagement,Low-cost email
+1134,149,5,4092.97,3,3,3,Needs attention,Limited-time reminder
+1322,149,2,3695.36,3,2,2,Low engagement,Low-cost email
+1413,149,7,23216.86,3,4,5,Best,Loyalty reward
+1642,149,8,2955.37,3,4,2,Needs attention,Limited-time reminder
+841,148,4,4257.5,3,3,3,Needs attention,Limited-time reminder
+932,148,12,15717.45,3,5,5,Best,Loyalty reward
+1164,148,2,3329.37,3,2,2,Low engagement,Low-cost email
+1422,148,5,3171.76,3,3,2,Needs attention,Limited-time reminder
+1482,148,20,36261.02,3,5,5,Best,Loyalty reward
+179,147,2,10253.23,3,1,4,Needs attention,Limited-time reminder
+188,147,1,3758.12,3,1,2,Low engagement,Low-cost email
+211,147,3,2271.31,3,2,2,Low engagement,Low-cost email
+437,147,5,10433.21,3,3,4,Needs attention,Limited-time reminder
+559,147,2,1275.38,3,1,1,Low engagement,Low-cost email
+1129,147,6,5386.84,3,4,3,Needs attention,Limited-time reminder
+1254,147,1,431.82,3,1,1,Low engagement,Low-cost email
+1366,147,2,5397.16,3,2,3,Needs attention,Limited-time reminder
+1484,147,11,12226.47,3,5,4,Best,Loyalty reward
+1620,147,8,3411.41,3,4,2,Needs attention,Limited-time reminder
+1800,147,1,1435.56,3,1,1,Low engagement,Low-cost email
+129,146,18,27623.85,3,5,5,Best,Loyalty reward
+236,146,11,13965.78,3,5,5,Best,Loyalty reward
+269,146,9,11344.81,3,4,4,Best,Loyalty reward
+364,146,3,8701.34,3,2,4,Needs attention,Limited-time reminder
+612,146,9,14206.18,3,4,5,Best,Loyalty reward
+664,146,2,812.32,3,1,1,Low engagement,Low-cost email
+964,146,15,27635.87,3,5,5,Best,Loyalty reward
+540,145,5,2046.48,3,3,2,Needs attention,Limited-time reminder
+560,145,8,12876.11,3,4,5,Best,Loyalty reward
+619,145,6,6609.96,3,4,3,Needs attention,Limited-time reminder
+676,145,4,1567.21,3,3,1,Low engagement,Low-cost email
+1532,145,7,8181.68,3,4,4,Needs attention,Limited-time reminder
+1590,145,1,1577.41,3,1,1,Low engagement,Low-cost email
+1606,145,4,2349.34,3,3,2,Needs attention,Limited-time reminder
+39,144,4,4850.22,3,2,3,Needs attention,Limited-time reminder
+96,144,2,2004.06,3,1,2,Low engagement,Low-cost email
+529,144,16,25804.37,3,5,5,Best,Loyalty reward
+783,144,3,8377.85,3,2,4,Needs attention,Limited-time reminder
+890,144,16,16581.49,3,5,5,Best,Loyalty reward
+1140,144,7,5345.58,3,4,3,Needs attention,Limited-time reminder
+1571,144,2,1210.12,3,2,1,Low engagement,Low-cost email
+1578,144,6,4102.18,3,4,3,Needs attention,Limited-time reminder
+346,143,5,4767.99,3,3,3,Needs attention,Limited-time reminder
+968,143,10,11276.13,3,5,4,Best,Loyalty reward
+1303,143,9,4777.21,3,5,3,Needs attention,Limited-time reminder
+54,142,11,8477.39,3,5,4,Best,Loyalty reward
+586,142,3,1472.43,3,2,1,Low engagement,Low-cost email
+824,142,6,3608.65,3,4,2,Needs attention,Limited-time reminder
+870,142,2,3163.59,3,2,2,Low engagement,Low-cost email
+922,142,4,4367.0,3,3,3,Needs attention,Limited-time reminder
+1268,142,11,12215.12,3,5,4,Best,Loyalty reward
+1758,142,10,8606.52,3,5,4,Best,Loyalty reward
+334,141,5,11546.32,3,3,4,Needs attention,Limited-time reminder
+347,141,2,4978.98,3,1,3,Needs attention,Limited-time reminder
+373,141,1,454.63,3,1,1,Low engagement,Low-cost email
+589,141,10,21460.72,3,5,5,Best,Loyalty reward
+1052,141,1,691.83,3,1,1,Low engagement,Low-cost email
+1408,141,11,6602.1,3,5,3,Needs attention,Limited-time reminder
+1774,141,2,1880.42,3,2,2,Low engagement,Low-cost email
+283,140,4,1868.27,3,2,1,Low engagement,Low-cost email
+388,140,5,5152.43,3,3,3,Needs attention,Limited-time reminder
+1513,140,2,1201.79,3,2,1,Low engagement,Low-cost email
+1437,139,4,12815.4,3,3,5,Needs attention,Limited-time reminder
+1799,139,12,11299.23,3,5,4,Best,Loyalty reward
+112,138,2,2827.22,3,1,2,Low engagement,Low-cost email
+625,138,6,8224.67,3,4,4,Needs attention,Limited-time reminder
+975,138,10,12990.77,3,5,5,Best,Loyalty reward
+1049,138,16,29868.35,3,5,5,Best,Loyalty reward
+1179,138,2,1305.16,3,2,1,Low engagement,Low-cost email
+1272,138,1,600.0,3,1,1,Low engagement,Low-cost email
+1330,138,21,19745.61,3,5,5,Best,Loyalty reward
+1622,138,14,10969.85,3,5,4,Best,Loyalty reward
+1679,138,4,8056.27,3,3,4,Needs attention,Limited-time reminder
+448,137,2,1613.97,3,1,1,Low engagement,Low-cost email
+1004,137,1,577.97,3,1,1,Low engagement,Low-cost email
+1386,137,1,248.14,3,1,1,Low engagement,Low-cost email
+1669,137,9,18396.27,3,5,5,Best,Loyalty reward
+1671,137,2,5309.14,3,2,3,Needs attention,Limited-time reminder
+1770,137,3,3639.83,3,2,2,Needs attention,Limited-time reminder
+249,136,3,2763.06,3,2,2,Low engagement,Low-cost email
+289,136,4,3456.71,3,2,2,Needs attention,Limited-time reminder
+381,136,5,7975.5,3,3,4,Needs attention,Limited-time reminder
+781,136,4,1388.63,3,3,1,Low engagement,Low-cost email
+1358,136,10,29205.26,3,5,5,Best,Loyalty reward
+1406,136,2,1969.31,3,2,2,Low engagement,Low-cost email
+1433,136,8,18858.89,3,4,5,Best,Loyalty reward
+1692,136,5,1818.74,3,3,1,Needs attention,Limited-time reminder
+1491,135,3,5618.18,3,2,3,Needs attention,Limited-time reminder
+1829,135,3,2462.2,3,2,2,Low engagement,Low-cost email
+115,134,1,1672.08,3,1,1,Low engagement,Low-cost email
+301,134,2,3767.76,3,1,2,Low engagement,Low-cost email
+360,134,5,26525.89,3,3,5,Best,Loyalty reward
+444,134,9,4105.65,3,4,3,Needs attention,Limited-time reminder
+1091,134,10,16521.51,3,5,5,Best,Loyalty reward
+1326,134,9,4649.81,3,5,3,Needs attention,Limited-time reminder
+1354,134,3,4627.42,3,2,3,Needs attention,Limited-time reminder
+1506,134,3,5805.01,3,2,3,Needs attention,Limited-time reminder
+1668,134,1,4239.02,3,1,3,Low engagement,Low-cost email
+1852,134,26,36587.97,3,5,5,Best,Loyalty reward
+184,133,3,3599.57,3,2,2,Needs attention,Limited-time reminder
+280,133,4,854.99,3,2,1,Low engagement,Low-cost email
+397,133,4,2274.57,3,3,2,Needs attention,Limited-time reminder
+1053,133,9,3799.99,3,4,3,Needs attention,Limited-time reminder
+1111,133,5,9744.19,3,3,4,Needs attention,Limited-time reminder
+1246,133,11,29294.8,3,5,5,Best,Loyalty reward
+1938,133,4,5663.88,3,3,3,Needs attention,Limited-time reminder
+384,132,6,16468.35,3,4,5,Needs attention,Limited-time reminder
+422,132,9,3189.11,3,4,2,Needs attention,Limited-time reminder
+1265,132,2,1020.25,3,2,1,Low engagement,Low-cost email
+1610,132,6,4287.62,3,4,3,Needs attention,Limited-time reminder
+94,131,5,4451.74,3,3,3,Needs attention,Limited-time reminder
+470,131,10,15701.7,3,5,5,Best,Loyalty reward
+659,131,8,10317.66,3,4,4,Needs attention,Limited-time reminder
+883,131,8,11325.62,3,4,4,Best,Loyalty reward
+1131,131,15,15751.15,3,5,5,Best,Loyalty reward
+1249,131,5,7116.45,3,3,4,Needs attention,Limited-time reminder
+1425,131,5,2336.75,3,3,2,Needs attention,Limited-time reminder
+87,130,6,15911.54,3,3,5,Needs attention,Limited-time reminder
+186,130,3,8239.97,3,2,4,Needs attention,Limited-time reminder
+689,130,5,9575.92,3,3,4,Needs attention,Limited-time reminder
+911,130,20,10689.67,3,5,4,Best,Loyalty reward
+913,130,18,9648.95,3,5,4,Best,Loyalty reward
+939,130,4,5632.09,3,3,3,Needs attention,Limited-time reminder
+1312,130,11,19778.83,3,5,5,Best,Loyalty reward
+1405,130,2,2412.88,3,2,2,Low engagement,Low-cost email
+1421,130,17,10571.96,3,5,4,Best,Loyalty reward
+1466,130,10,8384.91,3,5,4,Best,Loyalty reward
+1662,130,7,17388.63,3,4,5,Best,Loyalty reward
+1956,130,1,1102.71,3,1,1,Low engagement,Low-cost email
+322,129,2,4233.79,3,1,3,Low engagement,Low-cost email
+377,129,29,21870.56,3,5,5,Best,Loyalty reward
+571,129,7,10657.63,3,4,4,Needs attention,Limited-time reminder
+896,129,6,10705.25,3,4,4,Needs attention,Limited-time reminder
+948,129,7,7098.32,3,4,4,Needs attention,Limited-time reminder
+999,129,4,1772.9,3,3,1,Low engagement,Low-cost email
+1445,129,8,6689.51,3,4,3,Needs attention,Limited-time reminder
+1499,129,8,10651.0,3,4,4,Needs attention,Limited-time reminder
+1040,128,3,8991.55,3,2,4,Needs attention,Limited-time reminder
+1097,128,10,12325.76,3,5,4,Best,Loyalty reward
+1146,128,9,19302.4,3,4,5,Best,Loyalty reward
+1237,128,6,3386.43,3,4,2,Needs attention,Limited-time reminder
+1370,128,7,7246.44,3,4,4,Needs attention,Limited-time reminder
+1430,128,7,5198.53,3,4,3,Needs attention,Limited-time reminder
+1797,128,1,4053.0,3,1,3,Low engagement,Low-cost email
+1802,128,3,4325.18,3,2,3,Needs attention,Limited-time reminder
+1838,128,11,14414.38,3,5,5,Best,Loyalty reward
+1895,128,2,1811.78,3,2,1,Low engagement,Low-cost email
+453,127,2,1147.43,3,1,1,Low engagement,Low-cost email
+533,127,7,5880.06,3,4,3,Needs attention,Limited-time reminder
+761,127,6,7307.56,3,4,4,Needs attention,Limited-time reminder
+928,127,1,780.68,3,1,1,Low engagement,Low-cost email
+1389,127,2,2966.16,3,2,2,Low engagement,Low-cost email
+1754,127,1,1011.04,3,1,1,Low engagement,Low-cost email
+428,126,13,11485.83,3,5,4,Best,Loyalty reward
+622,126,11,23024.21,3,5,5,Best,Loyalty reward
+746,126,11,16308.77,3,5,5,Best,Loyalty reward
+921,126,3,3353.53,3,2,2,Needs attention,Limited-time reminder
+1438,126,5,3567.78,3,3,2,Needs attention,Limited-time reminder
+208,125,11,12146.24,3,5,4,Best,Loyalty reward
+429,125,4,4390.92,3,3,3,Needs attention,Limited-time reminder
+1036,125,5,6120.37,3,3,3,Needs attention,Limited-time reminder
+1503,125,8,3710.68,3,4,2,Needs attention,Limited-time reminder
+1534,125,3,1943.21,3,2,2,Low engagement,Low-cost email
+1677,125,14,13438.71,3,5,5,Best,Loyalty reward
+297,124,3,3715.4,3,2,2,Needs attention,Limited-time reminder
+486,124,5,3112.01,3,3,2,Needs attention,Limited-time reminder
+503,124,14,44372.14,3,5,5,Best,Loyalty reward
+632,124,3,2512.86,3,2,2,Low engagement,Low-cost email
+845,124,2,1144.03,3,2,1,Low engagement,Low-cost email
+877,124,15,30934.27,3,5,5,Best,Loyalty reward
+888,124,4,1632.41,3,3,1,Low engagement,Low-cost email
+909,124,5,6900.81,3,3,4,Needs attention,Limited-time reminder
+933,124,4,10486.71,4,3,4,Needs attention,Limited-time reminder
+1420,124,2,1732.2,4,2,1,Low engagement,Low-cost email
+1978,124,5,3533.19,4,3,2,Needs attention,Limited-time reminder
+200,123,3,3630.42,4,2,2,Needs attention,Limited-time reminder
+213,123,1,1958.28,4,1,2,Low engagement,Low-cost email
+386,123,12,5311.42,4,5,3,Best,Loyalty reward
+677,123,12,6348.8,4,5,3,Best,Loyalty reward
+1790,122,5,3489.39,4,3,2,Needs attention,Limited-time reminder
+471,121,16,29713.08,4,5,5,Best,Loyalty reward
+1612,121,16,26022.26,4,5,5,Best,Loyalty reward
+1750,121,12,30629.32,4,5,5,Best,Loyalty reward
+43,120,3,3080.2,4,2,2,Needs attention,Limited-time reminder
+250,120,6,4372.89,4,3,3,Needs attention,Limited-time reminder
+1309,120,5,5464.99,4,3,3,Needs attention,Limited-time reminder
+1325,120,8,8069.23,4,4,4,Needs attention,Limited-time reminder
+1393,120,5,4083.32,4,3,3,Needs attention,Limited-time reminder
+1840,120,3,1843.24,4,2,1,Low engagement,Low-cost email
+147,119,2,1199.39,4,1,1,Low engagement,Low-cost email
+356,119,6,5871.55,4,4,3,Needs attention,Limited-time reminder
+803,119,6,12953.45,4,4,5,Needs attention,Limited-time reminder
+1122,119,1,1074.9,4,1,1,Low engagement,Low-cost email
+140,118,4,4392.06,4,2,3,Needs attention,Limited-time reminder
+416,118,3,2842.14,4,2,2,Low engagement,Low-cost email
+914,118,1,741.87,4,1,1,Low engagement,Low-cost email
+934,118,4,4484.26,4,3,3,Needs attention,Limited-time reminder
+1043,118,21,10107.3,4,5,4,Best,Loyalty reward
+1475,118,6,9207.96,4,4,4,Needs attention,Limited-time reminder
+1700,118,7,13399.26,4,4,5,Best,Loyalty reward
+1784,118,9,14775.24,4,5,5,Best,Loyalty reward
+131,117,4,2263.17,4,2,2,Needs attention,Limited-time reminder
+1293,117,8,9814.15,4,4,4,Best,Loyalty reward
+1404,117,5,5680.04,4,3,3,Needs attention,Limited-time reminder
+1486,117,10,8421.46,4,5,4,Best,Loyalty reward
+1919,117,14,29420.51,4,5,5,Best,Loyalty reward
+639,116,11,19504.16,4,5,5,Best,Loyalty reward
+710,116,3,1274.97,4,2,1,Low engagement,Low-cost email
+902,116,5,3265.13,4,3,2,Needs attention,Limited-time reminder
+1965,116,1,961.5,4,1,1,Low engagement,Low-cost email
+26,115,6,13574.55,4,3,5,Needs attention,Limited-time reminder
+240,115,8,12622.53,4,4,5,Best,Loyalty reward
+295,115,4,4654.29,4,2,3,Needs attention,Limited-time reminder
+753,115,4,5528.52,4,3,3,Needs attention,Limited-time reminder
+1130,115,3,2224.02,4,2,2,Low engagement,Low-cost email
+1538,115,11,3476.39,4,5,2,Needs attention,Limited-time reminder
+1563,115,7,10948.93,4,4,4,Needs attention,Limited-time reminder
+555,114,2,7940.2,4,1,4,Needs attention,Limited-time reminder
+615,114,3,1591.44,4,2,1,Low engagement,Low-cost email
+780,114,2,2067.38,4,1,2,Low engagement,Low-cost email
+1558,114,2,1917.44,4,2,2,Low engagement,Low-cost email
+8,113,3,2188.03,4,2,2,Low engagement,Low-cost email
+192,113,1,945.73,4,1,1,Low engagement,Low-cost email
+304,113,4,1644.56,4,3,1,Low engagement,Low-cost email
+473,113,14,19727.53,4,5,5,Best,Loyalty reward
+577,113,9,3481.47,4,4,2,Needs attention,Limited-time reminder
+637,113,7,9402.51,4,4,4,Needs attention,Limited-time reminder
+855,113,2,2987.52,4,2,2,Low engagement,Low-cost email
+880,113,3,8089.19,4,2,4,Needs attention,Limited-time reminder
+1007,113,8,4616.41,4,4,3,Needs attention,Limited-time reminder
+1118,113,5,6248.33,4,3,3,Needs attention,Limited-time reminder
+1142,113,15,50603.23,4,5,5,Best,Loyalty reward
+1218,113,4,6757.27,4,3,3,Needs attention,Limited-time reminder
+1244,113,5,13110.57,4,3,5,Needs attention,Limited-time reminder
+1448,113,1,428.31,4,1,1,Low engagement,Low-cost email
+1968,113,3,2848.1,4,2,2,Low engagement,Low-cost email
+852,112,6,9399.17,4,4,4,Needs attention,Limited-time reminder
+1221,112,5,8384.37,4,3,4,Needs attention,Limited-time reminder
+1367,112,3,2475.6,4,2,2,Low engagement,Low-cost email
+1411,112,5,2014.18,4,3,2,Promising,Suggest related products
+1710,112,8,14620.45,4,4,5,Best,Loyalty reward
+1958,112,7,16506.19,4,4,5,Best,Loyalty reward
+1552,111,4,8765.05,4,3,4,Needs attention,Limited-time reminder
+1562,111,1,1801.39,4,1,1,Low engagement,Low-cost email
+1744,111,6,10854.45,4,4,4,Needs attention,Limited-time reminder
+1886,111,6,8759.24,4,4,4,Needs attention,Limited-time reminder
+1905,110,3,5808.87,4,2,3,Needs attention,Limited-time reminder
+139,109,5,8626.21,4,3,4,Needs attention,Limited-time reminder
+150,109,10,37858.48,4,5,5,Best,Loyalty reward
+308,109,7,4133.2,4,4,3,Needs attention,Limited-time reminder
+488,109,10,14946.06,4,5,5,Best,Loyalty reward
+515,109,6,12316.72,4,4,4,Needs attention,Limited-time reminder
+644,109,2,2465.86,4,1,2,Low engagement,Low-cost email
+940,109,2,1555.88,4,2,1,Low engagement,Low-cost email
+1039,109,4,5250.52,4,3,3,Needs attention,Limited-time reminder
+1280,109,5,4689.13,4,3,3,Needs attention,Limited-time reminder
+1295,109,8,7379.86,4,4,4,Needs attention,Limited-time reminder
+1301,109,5,3311.62,4,3,2,Needs attention,Limited-time reminder
+1356,109,17,46320.26,4,5,5,Best,Loyalty reward
+1368,109,6,3428.05,4,4,2,Needs attention,Limited-time reminder
+1897,109,9,27895.17,4,5,5,Best,Loyalty reward
+587,108,9,9398.9,4,4,4,Best,Loyalty reward
+1050,108,2,5108.73,4,2,3,Needs attention,Limited-time reminder
+1106,108,3,1387.51,4,2,1,Low engagement,Low-cost email
+1148,108,7,6588.05,4,4,3,Needs attention,Limited-time reminder
+1869,108,12,6782.75,4,5,3,Best,Loyalty reward
+162,107,2,4738.26,4,1,3,Needs attention,Limited-time reminder
+443,107,3,2645.93,4,2,2,Low engagement,Low-cost email
+770,107,1,1398.32,4,1,1,Low engagement,Low-cost email
+894,107,6,13242.3,4,4,5,Needs attention,Limited-time reminder
+915,107,4,23562.79,4,3,5,Needs attention,Limited-time reminder
+1324,107,13,16536.85,4,5,5,Best,Loyalty reward
+1579,107,10,12411.75,4,5,4,Best,Loyalty reward
+1639,107,5,5102.66,4,3,3,Needs attention,Limited-time reminder
+1782,107,12,8434.75,4,5,4,Best,Loyalty reward
+671,106,14,16398.5,4,5,5,Best,Loyalty reward
+736,106,5,7913.75,4,3,4,Needs attention,Limited-time reminder
+252,105,6,7068.69,4,3,4,Needs attention,Limited-time reminder
+263,105,6,3487.76,4,3,2,Promising,Suggest related products
+460,105,5,10409.95,4,3,4,Needs attention,Limited-time reminder
+493,105,5,2779.36,4,3,2,Promising,Suggest related products
+618,105,14,21257.42,4,5,5,Best,Loyalty reward
+1256,105,6,8007.12,4,4,4,Needs attention,Limited-time reminder
+1300,105,7,10460.71,4,4,4,Best,Loyalty reward
+1512,105,4,3351.78,4,3,2,Promising,Suggest related products
+1564,105,6,3188.26,4,4,2,Promising,Suggest related products
+1645,105,2,811.25,4,2,1,Low engagement,Low-cost email
+963,104,5,7758.34,4,3,4,Needs attention,Limited-time reminder
+1024,104,3,1290.22,4,2,1,Low engagement,Low-cost email
+1031,104,8,7429.56,4,4,4,Needs attention,Limited-time reminder
+1107,104,2,2133.16,4,2,2,Low engagement,Low-cost email
+1154,104,6,7076.06,4,4,4,Needs attention,Limited-time reminder
+1190,104,6,7578.75,4,4,4,Needs attention,Limited-time reminder
+1375,104,14,29589.41,4,5,5,Best,Loyalty reward
+1567,104,9,2574.89,4,5,2,Promising,Suggest related products
+1979,104,5,2602.55,4,3,2,Promising,Suggest related products
+1982,104,4,1903.21,4,3,2,Promising,Suggest related products
+843,103,3,1231.14,4,2,1,Low engagement,Low-cost email
+315,102,7,8204.51,4,4,4,Needs attention,Limited-time reminder
+336,102,3,2886.0,4,2,2,Promising,Suggest related products
+826,102,4,7192.31,4,3,4,Needs attention,Limited-time reminder
+1976,102,7,16640.35,4,4,5,Best,Loyalty reward
+1987,102,12,41690.24,4,5,5,Best,Loyalty reward
+338,101,4,1848.1,4,3,1,Promising,Suggest related products
+792,101,3,2111.66,4,2,2,Low engagement,Low-cost email
+864,101,6,4715.46,4,4,3,Promising,Suggest related products
+1046,101,9,16403.26,4,4,5,Best,Loyalty reward
+1169,101,25,30169.13,4,5,5,Best,Loyalty reward
+1350,101,5,4054.05,4,3,3,Promising,Suggest related products
+1831,101,16,20167.1,4,5,5,Best,Loyalty reward
+48,100,1,1174.45,4,1,1,Low engagement,Low-cost email
+588,100,1,1047.63,4,1,1,Low engagement,Low-cost email
+626,100,10,10399.45,4,5,4,Best,Loyalty reward
+641,100,8,4957.49,4,4,3,Promising,Suggest related products
+760,100,4,8925.84,4,3,4,Needs attention,Limited-time reminder
+884,100,10,26666.37,4,5,5,Best,Loyalty reward
+1172,100,7,8195.37,4,4,4,Needs attention,Limited-time reminder
+1615,100,2,1384.15,4,2,1,Low engagement,Low-cost email
+1808,100,7,8658.96,4,4,4,Needs attention,Limited-time reminder
+1945,100,5,18714.31,4,3,5,Best,Loyalty reward
+389,99,3,3743.45,4,2,2,Promising,Suggest related products
+814,99,2,3096.11,4,2,2,Low engagement,Low-cost email
+1609,99,6,4228.69,4,4,3,Promising,Suggest related products
+34,98,4,4133.95,4,2,3,Promising,Suggest related products
+278,98,1,430.08,4,1,1,Low engagement,Low-cost email
+357,98,5,6108.44,4,3,3,Promising,Suggest related products
+842,98,3,2709.86,4,2,2,Promising,Suggest related products
+1151,98,6,9752.64,4,4,4,Needs attention,Limited-time reminder
+1576,98,8,8596.66,4,4,4,Best,Loyalty reward
+1778,98,18,8868.21,4,5,4,Best,Loyalty reward
+1792,98,11,10526.53,4,5,4,Best,Loyalty reward
+1893,98,14,23494.56,4,5,5,Best,Loyalty reward
+82,97,8,6164.37,4,4,3,Promising,Suggest related products
+101,97,7,6374.73,4,4,3,Promising,Suggest related products
+401,97,4,10890.21,4,3,4,Needs attention,Limited-time reminder
+774,97,6,6410.73,4,4,3,Promising,Suggest related products
+1133,97,13,19291.97,4,5,5,Best,Loyalty reward
+1436,97,2,3185.21,4,2,2,Low engagement,Low-cost email
+1601,97,17,43725.63,4,5,5,Best,Loyalty reward
+1690,97,3,2534.53,4,2,2,Promising,Suggest related products
+1813,97,5,3589.31,4,3,2,Promising,Suggest related products
+1817,97,9,20758.55,4,5,5,Best,Loyalty reward
+1932,97,4,1428.98,4,3,1,Low engagement,Low-cost email
+354,96,7,2954.73,4,4,2,Promising,Suggest related products
+573,96,3,4895.09,4,2,3,Promising,Suggest related products
+616,96,3,1884.17,4,2,2,Low engagement,Low-cost email
+1136,96,10,2826.26,4,5,2,Promising,Suggest related products
+1378,96,2,1214.19,4,2,1,Low engagement,Low-cost email
+1555,96,9,18367.69,4,5,5,Best,Loyalty reward
+1614,96,5,16994.54,4,3,5,Best,Loyalty reward
+1635,96,18,12864.66,4,5,5,Best,Loyalty reward
+1714,96,4,2535.47,4,3,2,Promising,Suggest related products
+68,95,13,19145.07,4,5,5,Best,Loyalty reward
+769,95,3,4348.03,4,2,3,Promising,Suggest related products
+1192,95,1,874.21,4,1,1,Low engagement,Low-cost email
+1377,95,10,11639.39,4,5,4,Best,Loyalty reward
+1518,95,4,1654.73,4,3,1,Promising,Suggest related products
+62,94,3,10574.48,4,2,4,Needs attention,Limited-time reminder
+99,94,3,1209.8,4,2,1,Low engagement,Low-cost email
+232,94,3,1670.67,4,2,1,Low engagement,Low-cost email
+796,94,7,2987.4,4,4,2,Promising,Suggest related products
+1939,94,6,3371.69,4,4,2,Promising,Suggest related products
+668,93,1,484.43,4,1,1,Low engagement,Low-cost email
+692,93,1,204.61,4,1,1,Low engagement,Low-cost email
+759,93,6,9365.98,4,4,4,Promising,Suggest related products
+1210,93,7,7101.9,4,4,4,Promising,Suggest related products
+1630,93,2,2265.78,4,2,2,Low engagement,Low-cost email
+1864,93,8,4320.22,4,4,3,Promising,Suggest related products
+225,92,6,3562.73,4,3,2,Promising,Suggest related products
+436,92,9,11843.72,4,4,4,Best,Loyalty reward
+1067,92,11,10904.42,4,5,4,Best,Loyalty reward
+1119,92,5,11562.74,4,3,4,Needs attention,Limited-time reminder
+1123,92,14,16715.87,4,5,5,Best,Loyalty reward
+1294,92,10,10057.75,4,5,4,Best,Loyalty reward
+1492,92,5,2299.27,4,3,2,Promising,Suggest related products
+1666,92,8,13050.71,4,4,5,Best,Loyalty reward
+1678,92,6,5550.21,4,4,3,Promising,Suggest related products
+1729,92,5,3524.89,4,3,2,Promising,Suggest related products
+261,91,3,3130.36,4,2,2,Promising,Suggest related products
+267,91,21,31329.91,4,5,5,Best,Loyalty reward
+479,91,5,14371.56,4,3,5,Needs attention,Limited-time reminder
+775,91,4,5439.68,4,3,3,Promising,Suggest related products
+1037,91,6,9695.39,4,4,4,Promising,Suggest related products
+1093,91,10,6766.09,4,5,3,Best,Loyalty reward
+1251,91,3,2703.08,4,2,2,Promising,Suggest related products
+1384,91,14,9788.45,4,5,4,Best,Loyalty reward
+1883,91,1,3371.48,4,1,2,Low engagement,Low-cost email
+11,90,2,5924.02,4,1,3,Promising,Suggest related products
+253,90,3,2663.34,4,2,2,Promising,Suggest related products
+371,90,5,4348.68,4,3,3,Promising,Suggest related products
+461,90,3,1258.18,4,2,1,Low engagement,Low-cost email
+524,90,6,8143.13,4,4,4,Promising,Suggest related products
+931,90,4,7980.99,4,3,4,Promising,Suggest related products
+989,90,7,16515.77,4,4,5,Best,Loyalty reward
+1536,90,3,9029.15,4,2,4,Promising,Suggest related products
+1551,90,2,5945.53,4,2,3,Promising,Suggest related products
+1591,90,44,40153.11,4,5,5,Best,Loyalty reward
+1636,90,20,49188.88,4,5,5,Best,Loyalty reward
+1767,90,9,5248.57,4,5,3,Promising,Suggest related products
+565,89,8,9028.13,4,4,4,Best,Loyalty reward
+665,89,9,27488.1,4,4,5,Best,Loyalty reward
+865,89,3,3165.13,4,2,2,Promising,Suggest related products
+992,89,16,20364.41,4,5,5,Best,Loyalty reward
+1196,89,7,15098.96,4,4,5,Best,Loyalty reward
+1308,89,6,6522.56,4,4,3,Promising,Suggest related products
+1582,89,19,31743.7,4,5,5,Best,Loyalty reward
+1617,89,1,1243.38,4,1,1,Low engagement,Low-cost email
+1693,89,7,3217.83,4,4,2,Promising,Suggest related products
+1977,89,5,6107.06,4,3,3,Promising,Suggest related products
+421,88,3,4015.45,4,2,3,Promising,Suggest related products
+844,88,17,26087.07,4,5,5,Best,Loyalty reward
+1026,88,10,41176.33,4,5,5,Best,Loyalty reward
+1069,88,2,3594.95,4,2,2,Promising,Suggest related products
+1098,88,9,27959.76,4,4,5,Best,Loyalty reward
+1238,88,16,21177.76,4,5,5,Best,Loyalty reward
+1291,88,5,7511.38,4,3,4,Promising,Suggest related products
+1373,88,6,10444.58,4,4,4,Promising,Suggest related products
+1450,88,6,3623.51,4,4,2,Promising,Suggest related products
+70,87,4,3558.3,4,2,2,Promising,Suggest related products
+138,87,1,490.9,4,1,1,Low engagement,Low-cost email
+427,87,8,14084.88,4,4,5,Best,Loyalty reward
+520,87,5,7015.59,4,3,4,Promising,Suggest related products
+1032,87,6,9587.46,4,4,4,Promising,Suggest related products
+1064,87,2,1702.02,4,2,1,Low engagement,Low-cost email
+1070,87,3,1417.6,4,2,1,Low engagement,Low-cost email
+1191,87,5,4149.08,4,3,3,Promising,Suggest related products
+1451,87,7,14087.11,4,4,5,Best,Loyalty reward
+403,86,13,9714.6,4,5,4,Best,Loyalty reward
+491,86,12,10422.45,4,5,4,Best,Loyalty reward
+656,86,3,4946.01,4,2,3,Promising,Suggest related products
+1029,86,9,24565.09,4,4,5,Best,Loyalty reward
+1580,86,4,2408.04,4,3,2,Promising,Suggest related products
+1680,86,8,4185.61,4,4,3,Promising,Suggest related products
+1889,86,12,8554.57,4,5,4,Best,Loyalty reward
+1949,86,1,455.19,4,1,1,Low engagement,Low-cost email
+122,85,3,2478.36,4,2,2,Promising,Suggest related products
+294,85,2,2854.84,4,1,2,Low engagement,Low-cost email
+440,85,14,15513.13,4,5,5,Best,Loyalty reward
+726,85,6,10195.48,4,4,4,Promising,Suggest related products
+730,85,15,34524.12,4,5,5,Best,Loyalty reward
+821,85,4,6058.47,4,3,3,Promising,Suggest related products
+1529,85,4,15855.98,4,3,5,Promising,Suggest related products
+1637,85,6,33504.23,4,4,5,Best,Loyalty reward
+1911,85,5,3399.6,4,3,2,Promising,Suggest related products
+23,84,8,23174.62,4,4,5,Best,Loyalty reward
+220,84,22,9575.54,4,5,4,Best,Loyalty reward
+266,84,1,783.12,4,1,1,Low engagement,Low-cost email
+505,84,5,3236.87,4,3,2,Promising,Suggest related products
+1241,84,2,4176.69,4,2,3,Promising,Suggest related products
+1539,84,1,6206.76,4,1,3,Promising,Suggest related products
+1708,84,7,5800.6,4,4,3,Promising,Suggest related products
+1830,84,8,6724.88,4,4,3,Promising,Suggest related products
+441,83,5,4466.41,4,3,3,Promising,Suggest related products
+782,83,16,5668.66,4,5,3,Best,Loyalty reward
+794,83,4,10705.83,4,3,4,Promising,Suggest related products
+942,83,5,8369.37,4,3,4,Promising,Suggest related products
+1435,83,10,14483.39,4,5,5,Best,Loyalty reward
+1811,83,2,2187.02,4,2,2,Low engagement,Low-cost email
+176,82,14,33788.21,4,5,5,Best,Loyalty reward
+286,82,11,14298.09,4,5,5,Best,Loyalty reward
+431,82,15,20824.88,4,5,5,Best,Loyalty reward
+895,82,13,26302.54,4,5,5,Best,Loyalty reward
+1341,82,4,5502.6,4,3,3,Promising,Suggest related products
+1494,82,11,11069.49,4,5,4,Best,Loyalty reward
+1584,82,3,6994.39,4,2,4,Promising,Suggest related products
+1619,82,2,661.93,4,2,1,Low engagement,Low-cost email
+19,81,3,3785.84,4,2,2,Promising,Suggest related products
+189,81,4,7235.58,4,2,4,Promising,Suggest related products
+719,81,6,19949.43,4,4,5,Best,Loyalty reward
+1296,81,6,4847.59,4,4,3,Promising,Suggest related products
+1537,81,1,777.25,4,1,1,Low engagement,Low-cost email
+1657,81,2,929.99,4,2,1,Low engagement,Low-cost email
+1747,81,16,55505.96,4,5,5,Best,Loyalty reward
+474,80,16,16593.31,4,5,5,Best,Loyalty reward
+957,80,4,2559.29,4,3,2,Promising,Suggest related products
+977,80,4,7975.33,4,3,4,Promising,Suggest related products
+1431,80,19,11697.07,4,5,4,Best,Loyalty reward
+1658,80,9,7133.39,4,5,4,Best,Loyalty reward
+1665,80,3,5542.9,4,2,3,Promising,Suggest related products
+418,79,5,6353.38,4,3,3,Promising,Suggest related products
+788,79,10,9534.96,4,5,4,Best,Loyalty reward
+1003,79,5,5941.29,4,3,3,Promising,Suggest related products
+1143,79,2,1082.02,4,2,1,Low engagement,Low-cost email
+1507,79,10,4092.18,4,5,3,Promising,Suggest related products
+183,78,8,7261.45,4,4,4,Promising,Suggest related products
+272,78,2,3792.09,4,1,2,Promising,Suggest related products
+454,78,10,7643.54,4,5,4,Best,Loyalty reward
+853,78,7,2505.22,4,4,2,Promising,Suggest related products
+1149,78,10,12890.57,4,5,5,Best,Loyalty reward
+1709,78,7,6568.48,4,4,3,Promising,Suggest related products
+1787,78,8,17578.68,4,4,5,Best,Loyalty reward
+1791,78,13,10727.45,4,5,4,Best,Loyalty reward
+270,77,12,12060.63,4,5,4,Best,Loyalty reward
+1008,77,6,2204.08,4,4,2,Promising,Suggest related products
+1105,77,3,1743.74,4,2,1,Promising,Suggest related products
+1478,77,1,1546.41,4,1,1,Low engagement,Low-cost email
+1943,77,7,12326.22,4,4,4,Best,Loyalty reward
+1971,77,5,5957.71,4,3,3,Promising,Suggest related products
+84,76,8,7729.55,4,4,4,Promising,Suggest related products
+170,76,13,21373.99,4,5,5,Best,Loyalty reward
+257,76,5,1831.53,4,3,1,Promising,Suggest related products
+1333,76,4,10764.61,4,3,4,Promising,Suggest related products
+1540,76,8,5120.7,4,4,3,Promising,Suggest related products
+1827,76,4,3798.43,4,3,3,Promising,Suggest related products
+1930,76,7,4219.12,4,4,3,Promising,Suggest related products
+79,75,13,9386.8,4,5,4,Best,Loyalty reward
+153,75,22,52895.65,4,5,5,Best,Loyalty reward
+168,75,2,812.99,4,1,1,Low engagement,Low-cost email
+703,75,11,9877.86,4,5,4,Best,Loyalty reward
+859,75,1,3315.97,4,1,2,Low engagement,Low-cost email
+1193,75,5,3325.76,4,3,2,Promising,Suggest related products
+1339,75,6,7887.56,4,4,4,Promising,Suggest related products
+1460,75,4,6860.54,4,3,4,Promising,Suggest related products
+1607,75,7,24003.61,4,4,5,Best,Loyalty reward
+63,74,11,16109.69,4,5,5,Best,Loyalty reward
+136,74,6,8280.36,4,3,4,Promising,Suggest related products
+383,74,1,1536.12,4,1,1,Low engagement,Low-cost email
+869,74,14,29951.3,4,5,5,Best,Loyalty reward
+1208,74,9,11337.21,4,4,4,Best,Loyalty reward
+1298,74,1,654.5,4,1,1,Low engagement,Low-cost email
+1317,74,10,8421.37,4,5,4,Best,Loyalty reward
+1347,74,6,9173.03,4,4,4,Promising,Suggest related products
+1556,74,3,19701.06,4,2,5,Promising,Suggest related products
+1682,74,8,11269.05,4,4,4,Best,Loyalty reward
+1765,74,5,6849.84,4,3,3,Promising,Suggest related products
+126,73,3,2875.05,4,2,2,Promising,Suggest related products
+157,73,6,6102.5,4,3,3,Promising,Suggest related products
+197,73,8,9832.4,4,4,4,Best,Loyalty reward
+233,73,1,360.45,4,1,1,Low engagement,Low-cost email
+522,73,10,33179.32,4,5,5,Best,Loyalty reward
+698,73,6,6760.47,4,4,3,Promising,Suggest related products
+718,73,7,9627.57,4,4,4,Promising,Suggest related products
+991,73,10,8679.49,4,5,4,Best,Loyalty reward
+1103,73,9,5285.1,4,4,3,Promising,Suggest related products
+1178,73,10,3385.57,4,5,2,Promising,Suggest related products
+1605,73,11,13426.71,4,5,5,Best,Loyalty reward
+1934,73,21,14862.0,4,5,5,Best,Loyalty reward
+100,72,26,6552.74,4,5,3,Best,Loyalty reward
+678,72,5,4927.88,4,3,3,Promising,Suggest related products
+1019,72,13,12357.77,4,5,4,Best,Loyalty reward
+190,71,2,2210.35,4,1,2,Promising,Suggest related products
+495,71,5,6211.96,4,3,3,Promising,Suggest related products
+673,71,8,10418.51,4,4,4,Best,Loyalty reward
+735,71,16,32325.08,4,5,5,Best,Loyalty reward
+952,71,11,5494.22,4,5,3,Promising,Suggest related products
+1073,71,6,10797.48,4,4,4,Promising,Suggest related products
+1116,71,7,5696.83,4,4,3,Promising,Suggest related products
+1414,71,4,3942.05,4,3,3,Promising,Suggest related products
+1458,71,14,14900.01,4,5,5,Best,Loyalty reward
+1860,71,7,14816.74,4,4,5,Best,Loyalty reward
+235,70,13,3787.76,4,5,2,Promising,Suggest related products
+834,70,13,27260.45,4,5,5,Best,Loyalty reward
+959,70,1,922.05,4,1,1,Low engagement,Low-cost email
+1255,70,2,3209.18,4,2,2,Promising,Suggest related products
+1712,70,6,4819.33,4,4,3,Promising,Suggest related products
+1739,70,3,2556.02,4,2,2,Promising,Suggest related products
+1755,70,3,2200.61,4,2,2,Promising,Suggest related products
+1772,70,8,2564.51,4,4,2,Promising,Suggest related products
+1821,70,6,4238.87,4,4,3,Promising,Suggest related products
+1899,70,8,3260.26,4,4,2,Promising,Suggest related products
+756,69,3,1250.17,4,2,1,Promising,Suggest related products
+1235,69,22,26844.63,4,5,5,Best,Loyalty reward
+1498,69,1,3419.7,4,1,2,Low engagement,Low-cost email
+109,68,1,1043.31,4,1,1,Low engagement,Low-cost email
+607,68,2,5874.18,4,1,3,Promising,Suggest related products
+686,68,7,15965.67,4,4,5,Best,Loyalty reward
+919,68,3,445.23,4,2,1,Low engagement,Low-cost email
+985,68,16,64568.28,4,5,5,Best,Loyalty reward
+1156,68,5,6195.24,4,3,3,Promising,Suggest related products
+2,67,14,23766.09,4,5,5,Best,Loyalty reward
+882,67,17,5431.9,4,5,3,Best,Loyalty reward
+1185,67,7,7907.58,4,4,4,Promising,Suggest related products
+1290,67,12,15279.7,5,5,5,Best,Loyalty reward
+1856,67,12,7441.93,5,5,4,Best,Loyalty reward
+27,66,12,25019.51,5,5,5,Best,Loyalty reward
+731,66,4,4693.39,5,3,3,Promising,Suggest related products
+918,66,8,4594.23,5,4,3,Promising,Suggest related products
+969,66,4,7799.94,5,3,4,Promising,Suggest related products
+998,66,15,12398.05,5,5,4,Best,Loyalty reward
+1000,66,15,20260.05,5,5,5,Best,Loyalty reward
+1152,66,24,18526.78,5,5,5,Best,Loyalty reward
+1371,66,6,9357.43,5,4,4,Promising,Suggest related products
+40,65,26,16518.85,5,5,5,Best,Loyalty reward
+145,65,7,5049.43,5,4,3,Promising,Suggest related products
+146,65,4,17964.75,5,2,5,Promising,Suggest related products
+393,65,4,3532.11,5,3,2,Promising,Suggest related products
+425,65,6,2408.02,5,4,2,Promising,Suggest related products
+946,65,7,18984.14,5,4,5,Best,Loyalty reward
+1198,65,5,5756.56,5,3,3,Promising,Suggest related products
+1455,65,1,604.77,5,1,1,Low engagement,Low-cost email
+1487,65,6,5011.62,5,4,3,Promising,Suggest related products
+1496,65,9,14540.01,5,5,5,Best,Loyalty reward
+1850,65,13,25582.64,5,5,5,Best,Loyalty reward
+226,64,8,4650.32,5,4,3,Promising,Suggest related products
+327,64,4,6424.73,5,3,3,Promising,Suggest related products
+358,64,12,30809.57,5,5,5,Best,Loyalty reward
+822,64,2,3471.35,5,2,2,Promising,Suggest related products
+1470,64,10,13198.97,5,5,5,Best,Loyalty reward
+1896,64,18,27682.21,5,5,5,Best,Loyalty reward
+1973,64,5,6610.8,5,3,3,Promising,Suggest related products
+74,63,6,21192.18,5,3,5,Best,Loyalty reward
+613,63,11,6577.29,5,5,3,Best,Loyalty reward
+617,63,4,9293.85,5,3,4,Promising,Suggest related products
+695,63,5,3734.62,5,3,2,Promising,Suggest related products
+954,63,29,30148.58,5,5,5,Best,Loyalty reward
+1020,63,4,3390.88,5,3,2,Promising,Suggest related products
+1180,63,2,1145.1,5,2,1,Low engagement,Low-cost email
+1428,63,4,11955.82,5,3,4,Promising,Suggest related products
+1818,63,4,5831.95,5,3,3,Promising,Suggest related products
+1963,63,8,9470.69,5,4,4,Promising,Suggest related products
+602,62,12,28197.66,5,5,5,Best,Loyalty reward
+848,62,9,31171.57,5,4,5,Best,Loyalty reward
+1252,62,4,1776.06,5,3,1,Promising,Suggest related products
+1304,62,10,8825.69,5,5,4,Best,Loyalty reward
+1399,62,4,1342.26,5,3,1,Promising,Suggest related products
+105,61,1,771.67,5,1,1,Low engagement,Low-cost email
+472,61,13,12085.77,5,5,4,Best,Loyalty reward
+543,61,7,7031.5,5,4,4,Promising,Suggest related products
+578,61,5,8686.68,5,3,4,Promising,Suggest related products
+640,61,1,2253.39,5,1,2,Low engagement,Low-cost email
+839,61,3,2417.68,5,2,2,Promising,Suggest related products
+1357,61,4,4695.72,5,3,3,Promising,Suggest related products
+1369,61,14,30601.46,5,5,5,Best,Loyalty reward
+1418,61,5,10511.15,5,3,4,Promising,Suggest related products
+1634,61,8,13186.06,5,4,5,Best,Loyalty reward
+1980,61,9,7495.54,5,5,4,Promising,Suggest related products
+91,60,25,30936.37,5,5,5,Best,Loyalty reward
+142,60,1,1107.07,5,1,1,Low engagement,Low-cost email
+191,60,21,22092.54,5,5,5,Best,Loyalty reward
+857,60,7,16711.48,5,4,5,Best,Loyalty reward
+868,60,4,4622.32,5,3,3,Promising,Suggest related products
+1041,60,4,5897.07,5,3,3,Promising,Suggest related products
+1209,60,5,3998.44,5,3,3,Promising,Suggest related products
+1573,60,16,35181.71,5,5,5,Best,Loyalty reward
+1740,60,7,2789.47,5,4,2,Promising,Suggest related products
+1848,60,13,23683.89,5,5,5,Best,Loyalty reward
+1890,60,9,8858.19,5,5,4,Best,Loyalty reward
+380,59,9,7865.63,5,4,4,Promising,Suggest related products
+382,59,7,3500.12,5,4,2,Promising,Suggest related products
+451,59,6,1568.48,5,4,1,Promising,Suggest related products
+1548,59,13,8573.02,5,5,4,Best,Loyalty reward
+141,58,5,7038.09,5,3,4,Promising,Suggest related products
+288,58,10,19923.12,5,5,5,Best,Loyalty reward
+333,58,7,7046.37,5,4,4,Promising,Suggest related products
+530,58,7,18314.05,5,4,5,Best,Loyalty reward
+691,58,5,6259.21,5,3,3,Promising,Suggest related products
+813,58,7,14568.41,5,4,5,Best,Loyalty reward
+996,58,6,17436.04,5,4,5,Best,Loyalty reward
+1257,58,5,3650.81,5,3,2,Promising,Suggest related products
+1379,58,8,12672.46,5,4,5,Best,Loyalty reward
+1410,58,12,31276.98,5,5,5,Best,Loyalty reward
+1752,58,13,13736.89,5,5,5,Best,Loyalty reward
+229,57,5,6218.62,5,3,3,Promising,Suggest related products
+953,57,25,34955.96,5,5,5,Best,Loyalty reward
+1084,57,2,5443.62,5,2,3,Promising,Suggest related products
+1474,57,3,4504.82,5,2,3,Promising,Suggest related products
+1795,57,11,4795.27,5,5,3,Promising,Suggest related products
+1921,57,7,4723.82,5,4,3,Promising,Suggest related products
+1933,57,11,29128.4,5,5,5,Best,Loyalty reward
+1957,57,10,8002.74,5,5,4,Best,Loyalty reward
+353,56,13,16053.37,5,5,5,Best,Loyalty reward
+504,56,5,1824.04,5,3,1,Promising,Suggest related products
+657,56,3,1017.07,5,2,1,Promising,Suggest related products
+789,56,11,10098.35,5,5,4,Best,Loyalty reward
+1248,56,8,15085.13,5,4,5,Best,Loyalty reward
+1737,56,10,9952.08,5,5,4,Best,Loyalty reward
+1777,56,4,2048.49,5,3,2,Promising,Suggest related products
+111,55,13,29125.78,5,5,5,Best,Loyalty reward
+328,55,4,19481.55,5,3,5,Promising,Suggest related products
+564,55,7,10412.88,5,4,4,Promising,Suggest related products
+614,55,8,5726.67,5,4,3,Promising,Suggest related products
+982,55,10,12846.25,5,5,5,Best,Loyalty reward
+1115,55,11,14627.05,5,5,5,Best,Loyalty reward
+1299,55,4,4794.11,5,3,3,Promising,Suggest related products
+1644,55,5,3970.26,5,3,3,Promising,Suggest related products
+1858,55,7,4642.85,5,4,3,Promising,Suggest related products
+1867,55,5,15593.09,5,3,5,Promising,Suggest related products
+210,54,14,44774.04,5,5,5,Best,Loyalty reward
+221,54,7,16090.81,5,4,5,Best,Loyalty reward
+1243,54,1,984.87,5,1,1,Low engagement,Low-cost email
+1323,54,2,1743.07,5,2,1,Promising,Suggest related products
+1400,54,3,6424.81,5,2,3,Promising,Suggest related products
+1429,54,6,6127.27,5,4,3,Promising,Suggest related products
+1727,54,15,18020.67,5,5,5,Best,Loyalty reward
+1928,54,5,6011.02,5,3,3,Promising,Suggest related products
+172,53,1,1810.18,5,1,1,Low engagement,Low-cost email
+209,53,7,31002.12,5,4,5,Best,Loyalty reward
+324,53,10,11462.34,5,5,4,Best,Loyalty reward
+341,53,2,3118.13,5,1,2,Promising,Suggest related products
+767,53,7,15357.23,5,4,5,Best,Loyalty reward
+1051,53,7,9050.33,5,4,4,Promising,Suggest related products
+1186,53,13,11126.05,5,5,4,Best,Loyalty reward
+1213,53,4,11078.93,5,3,4,Promising,Suggest related products
+1355,53,12,39627.07,5,5,5,Best,Loyalty reward
+1439,53,2,2899.44,5,2,2,Promising,Suggest related products
+1472,53,4,5242.37,5,3,3,Promising,Suggest related products
+1585,53,14,12741.13,5,5,5,Best,Loyalty reward
+1647,53,7,15563.57,5,4,5,Best,Loyalty reward
+1865,53,3,4757.05,5,2,3,Promising,Suggest related products
+1953,53,8,7387.78,5,4,4,Promising,Suggest related products
+430,52,15,15020.19,5,5,5,Best,Loyalty reward
+763,52,25,59385.91,5,5,5,Best,Loyalty reward
+831,52,19,10100.13,5,5,4,Best,Loyalty reward
+893,52,4,2336.6,5,3,2,Promising,Suggest related products
+986,52,4,4827.1,5,3,3,Promising,Suggest related products
+987,52,8,19500.67,5,4,5,Best,Loyalty reward
+1643,52,7,10739.43,5,4,4,Promising,Suggest related products
+1695,52,4,7464.96,5,3,4,Promising,Suggest related products
+1857,52,1,3658.28,5,1,2,Promising,Suggest related products
+570,51,4,13362.41,5,3,5,Promising,Suggest related products
+690,51,5,3187.36,5,3,2,Promising,Suggest related products
+1514,51,13,35232.17,5,5,5,Best,Loyalty reward
+1524,51,1,1667.56,5,1,1,Low engagement,Low-cost email
+361,50,2,903.56,5,1,1,Low engagement,Low-cost email
+435,50,6,9463.5,5,4,4,Promising,Suggest related products
+550,50,14,36055.47,5,5,5,Best,Loyalty reward
+693,50,4,6048.11,5,3,3,Promising,Suggest related products
+849,50,25,18538.51,5,5,5,Best,Loyalty reward
+858,50,8,5000.3,5,4,3,Promising,Suggest related products
+1128,50,4,12540.74,5,3,5,Promising,Suggest related products
+174,49,7,18549.03,5,4,5,Best,Loyalty reward
+636,49,4,4767.01,5,3,3,Promising,Suggest related products
+1059,49,9,8064.97,5,4,4,Promising,Suggest related products
+1125,49,6,3202.17,5,4,2,Promising,Suggest related products
+1226,49,2,3235.75,5,2,2,Promising,Suggest related products
+1467,49,2,1991.61,5,2,2,Promising,Suggest related products
+1687,49,7,9863.07,5,4,4,Promising,Suggest related products
+1845,49,9,12479.07,5,5,4,Best,Loyalty reward
+941,48,11,7387.75,5,5,4,Promising,Suggest related products
+1216,48,15,10871.4,5,5,4,Best,Loyalty reward
+1734,48,5,6872.33,5,3,4,Promising,Suggest related products
+1785,48,5,11806.66,5,3,4,Promising,Suggest related products
+1974,48,2,3814.39,5,2,3,Promising,Suggest related products
+1986,48,4,7475.58,5,3,4,Promising,Suggest related products
+1992,48,2,5187.06,5,2,3,Promising,Suggest related products
+1994,48,7,8631.98,5,4,4,Promising,Suggest related products
+55,47,18,55885.52,5,5,5,Best,Loyalty reward
+158,47,10,4891.08,5,5,3,Promising,Suggest related products
+687,47,5,3298.17,5,3,2,Promising,Suggest related products
+751,47,2,2646.44,5,1,2,Promising,Suggest related products
+754,47,17,11869.87,5,5,4,Best,Loyalty reward
+1110,47,11,12484.06,5,5,4,Best,Loyalty reward
+1691,47,10,5182.28,5,5,3,Promising,Suggest related products
+1732,47,15,16525.14,5,5,5,Best,Loyalty reward
+38,46,8,6855.81,5,4,3,Promising,Suggest related products
+600,46,7,3789.38,5,4,2,Promising,Suggest related products
+799,46,7,6693.94,5,4,3,Promising,Suggest related products
+1281,46,3,1540.85,5,2,1,Promising,Suggest related products
+1452,46,4,5727.71,5,3,3,Promising,Suggest related products
+1616,46,7,7426.32,5,4,4,Promising,Suggest related products
+1781,46,13,25559.39,5,5,5,Best,Loyalty reward
+1927,46,11,23946.5,5,5,5,Best,Loyalty reward
+49,45,4,5415.07,5,2,3,Promising,Suggest related products
+202,45,7,6434.93,5,4,3,Promising,Suggest related products
+655,45,5,2122.81,5,3,2,Promising,Suggest related products
+956,45,5,12561.91,5,3,5,Promising,Suggest related products
+960,45,4,3153.11,5,3,2,Promising,Suggest related products
+993,45,9,11325.3,5,4,4,Best,Loyalty reward
+1206,45,2,1470.48,5,2,1,Promising,Suggest related products
+1319,45,6,7391.24,5,4,4,Promising,Suggest related products
+1365,45,4,9004.95,5,3,4,Promising,Suggest related products
+1457,45,7,10672.12,5,4,4,Promising,Suggest related products
+1759,45,6,7912.85,5,4,4,Promising,Suggest related products
+1843,45,13,21226.89,5,5,5,Best,Loyalty reward
+1877,45,7,4260.27,5,4,3,Promising,Suggest related products
+417,44,10,7726.38,5,5,4,Promising,Suggest related products
+1160,44,4,11640.85,5,3,4,Promising,Suggest related products
+1278,44,13,41479.13,5,5,5,Best,Loyalty reward
+1376,44,9,6224.75,5,5,3,Promising,Suggest related products
+1459,44,12,12518.59,5,5,4,Best,Loyalty reward
+1561,44,3,3361.72,5,2,2,Promising,Suggest related products
+1649,44,6,17709.15,5,4,5,Promising,Suggest related products
+1960,44,11,24097.19,5,5,5,Best,Loyalty reward
+114,43,16,7852.72,5,5,4,Best,Loyalty reward
+827,43,2,796.5,5,2,1,Promising,Suggest related products
+1163,43,8,3210.13,5,4,2,Promising,Suggest related products
+1398,43,10,66162.17,5,5,5,Best,Loyalty reward
+1598,43,15,18742.03,5,5,5,Best,Loyalty reward
+1793,43,7,3321.4,5,4,2,Promising,Suggest related products
+1914,43,5,12333.19,5,3,4,Promising,Suggest related products
+121,42,10,10674.88,5,5,4,Best,Loyalty reward
+506,42,15,2279.91,5,5,2,Promising,Suggest related products
+553,42,5,2391.87,5,3,2,Promising,Suggest related products
+1526,42,5,13416.11,5,3,5,Promising,Suggest related products
+1660,42,16,18307.67,5,5,5,Best,Loyalty reward
+1855,42,24,27853.88,5,5,5,Best,Loyalty reward
+370,41,6,2676.87,5,4,2,Promising,Suggest related products
+784,41,9,11028.34,5,4,4,Promising,Suggest related products
+1480,41,21,39723.63,5,5,5,Best,Loyalty reward
+1825,41,15,19774.31,5,5,5,Best,Loyalty reward
+567,40,6,6057.49,5,4,3,Promising,Suggest related products
+629,40,9,13335.86,5,4,5,Best,Loyalty reward
+1471,40,1,3008.04,5,1,2,Promising,Suggest related products
+1495,40,4,2441.46,5,3,2,Promising,Suggest related products
+1950,40,9,9307.56,5,5,4,Promising,Suggest related products
+1959,40,18,24264.71,5,5,5,Best,Loyalty reward
+72,39,5,1539.87,5,3,1,Promising,Suggest related products
+994,39,6,2172.1,5,4,2,Promising,Suggest related products
+1124,39,9,7268.55,5,4,4,Promising,Suggest related products
+1449,39,7,14167.22,5,4,5,Promising,Suggest related products
+1465,39,3,6811.98,5,2,3,Promising,Suggest related products
+1718,39,6,10235.97,5,4,4,Promising,Suggest related products
+369,38,4,6756.04,5,3,3,Promising,Suggest related products
+400,38,6,9554.36,5,4,4,Promising,Suggest related products
+490,38,11,19201.82,5,5,5,Best,Loyalty reward
+1048,38,10,22964.33,5,5,5,Best,Loyalty reward
+1652,38,5,3669.74,5,3,2,Promising,Suggest related products
+45,37,12,18435.27,5,5,5,Best,Loyalty reward
+160,37,5,5429.14,5,3,3,Promising,Suggest related products
+299,37,18,11521.51,5,5,4,Best,Loyalty reward
+1360,37,8,9221.92,5,4,4,Promising,Suggest related products
+648,36,2,2120.35,5,1,2,Promising,Suggest related products
+1077,36,8,16140.43,5,4,5,Best,Loyalty reward
+1141,36,16,9021.98,5,5,4,Best,Loyalty reward
+1194,36,13,10776.38,5,5,4,Best,Loyalty reward
+1547,36,7,7773.58,5,4,4,Promising,Suggest related products
+1595,36,13,26473.69,5,5,5,Best,Loyalty reward
+1681,36,11,28142.36,5,5,5,Best,Loyalty reward
+302,35,10,32941.89,5,5,5,Best,Loyalty reward
+647,35,5,2257.15,5,3,2,Promising,Suggest related products
+873,35,12,7703.66,5,5,4,Promising,Suggest related products
+1261,35,9,8998.2,5,4,4,Promising,Suggest related products
+688,34,7,6040.86,5,4,3,Promising,Suggest related products
+1158,34,2,2321.9,5,2,2,Promising,Suggest related products
+1464,34,5,7863.37,5,3,4,Promising,Suggest related products
+1835,34,2,2854.92,5,2,2,Promising,Suggest related products
+32,33,8,3660.16,5,4,2,Promising,Suggest related products
+387,33,6,17344.98,5,4,5,Promising,Suggest related products
+509,33,15,3225.85,5,5,2,Promising,Suggest related products
+642,33,7,7388.56,5,4,4,Promising,Suggest related products
+1361,33,5,18704.63,5,3,5,Promising,Suggest related products
+215,32,7,13969.81,5,4,5,Promising,Suggest related products
+306,32,2,2458.08,5,1,2,Promising,Suggest related products
+513,32,8,18646.28,5,4,5,Best,Loyalty reward
+682,32,5,8536.6,5,3,4,Promising,Suggest related products
+721,32,12,10048.21,5,5,4,Best,Loyalty reward
+908,32,7,6143.97,5,4,3,Promising,Suggest related products
+972,32,6,7718.51,5,4,4,Promising,Suggest related products
+1234,32,8,18112.65,5,4,5,Best,Loyalty reward
+1340,32,18,78816.71,5,5,5,Best,Loyalty reward
+1525,32,6,12332.3,5,4,4,Promising,Suggest related products
+1528,32,12,20935.96,5,5,5,Best,Loyalty reward
+1706,32,13,26206.95,5,5,5,Best,Loyalty reward
+1783,32,22,14593.15,5,5,5,Best,Loyalty reward
+1870,32,4,1649.89,5,3,1,Promising,Suggest related products
+1,31,7,4940.22,5,4,3,Promising,Suggest related products
+178,31,2,1624.77,5,1,1,Promising,Suggest related products
+282,31,9,6118.87,5,4,3,Promising,Suggest related products
+696,31,31,21281.84,5,5,5,Best,Loyalty reward
+1147,31,5,6105.73,5,3,3,Promising,Suggest related products
+1157,31,19,11658.25,5,5,4,Best,Loyalty reward
+1385,31,29,9889.62,5,5,4,Best,Loyalty reward
+1667,31,3,1637.67,5,2,1,Promising,Suggest related products
+1775,31,1,1899.37,5,1,2,Promising,Suggest related products
+22,30,4,3319.23,5,2,2,Promising,Suggest related products
+53,30,3,1523.62,5,2,1,Promising,Suggest related products
+180,30,2,6344.36,5,1,3,Promising,Suggest related products
+329,30,8,8369.93,5,4,4,Promising,Suggest related products
+762,30,4,3425.6,5,3,2,Promising,Suggest related products
+1195,30,6,8304.77,5,4,4,Promising,Suggest related products
+1253,30,5,8099.02,5,3,4,Promising,Suggest related products
+1402,30,3,652.49,5,2,1,Promising,Suggest related products
+1999,30,2,968.03,5,2,1,Promising,Suggest related products
+106,29,6,6626.03,5,3,3,Promising,Suggest related products
+169,29,3,5318.17,5,2,3,Promising,Suggest related products
+241,29,4,2714.6,5,2,2,Promising,Suggest related products
+303,29,9,5783.52,5,4,3,Promising,Suggest related products
+359,29,26,70456.39,5,5,5,Best,Loyalty reward
+363,29,4,2970.59,5,3,2,Promising,Suggest related products
+521,29,11,31942.79,5,5,5,Best,Loyalty reward
+706,29,7,7205.22,5,4,4,Promising,Suggest related products
+1509,29,6,8191.4,5,4,4,Promising,Suggest related products
+1715,29,6,6706.14,5,4,3,Promising,Suggest related products
+1738,29,2,3307.02,5,2,2,Promising,Suggest related products
+1762,29,5,2939.23,5,3,2,Promising,Suggest related products
+1901,29,10,18271.38,5,5,5,Best,Loyalty reward
+6,28,6,5119.51,5,3,3,Promising,Suggest related products
+758,28,1,533.41,5,1,1,Low engagement,Low-cost email
+1581,28,6,5145.32,5,4,3,Promising,Suggest related products
+1638,28,15,17068.44,5,5,5,Best,Loyalty reward
+1685,28,12,18336.73,5,5,5,Best,Loyalty reward
+1822,28,4,3262.68,5,3,2,Promising,Suggest related products
+1975,28,5,13501.72,5,3,5,Promising,Suggest related products
+498,27,8,7760.47,5,4,4,Promising,Suggest related products
+541,27,5,2388.58,5,3,2,Promising,Suggest related products
+1316,27,9,13514.21,5,5,5,Promising,Suggest related products
+69,26,15,7456.36,5,5,4,Promising,Suggest related products
+791,26,14,49207.71,5,5,5,Best,Loyalty reward
+872,26,4,5041.14,5,3,3,Promising,Suggest related products
+1139,26,15,24348.84,5,5,5,Best,Loyalty reward
+1245,26,3,12624.2,5,2,5,Promising,Suggest related products
+1523,26,15,21254.09,5,5,5,Best,Loyalty reward
+1753,26,8,6046.33,5,4,3,Promising,Suggest related products
+658,25,8,8138.55,5,4,4,Promising,Suggest related products
+672,25,14,30604.76,5,5,5,Best,Loyalty reward
+945,25,3,1917.95,5,2,2,Promising,Suggest related products
+1574,25,15,27431.23,5,5,5,Best,Loyalty reward
+1599,25,13,49406.09,5,5,5,Best,Loyalty reward
+1632,25,15,19318.99,5,5,5,Best,Loyalty reward
+85,24,11,10875.25,5,5,4,Promising,Suggest related products
+260,24,2,992.61,5,1,1,Promising,Suggest related products
+476,24,1,1480.12,5,1,1,Promising,Suggest related products
+611,24,4,5191.64,5,3,3,Promising,Suggest related products
+1270,24,4,4545.92,5,3,3,Promising,Suggest related products
+17,23,3,5419.08,5,2,3,Promising,Suggest related products
+331,23,27,39063.32,5,5,5,Best,Loyalty reward
+487,23,7,4137.6,5,4,3,Promising,Suggest related products
+802,23,7,9013.27,5,4,4,Promising,Suggest related products
+424,22,5,2650.3,5,3,2,Promising,Suggest related products
+680,22,11,9030.45,5,5,4,Promising,Suggest related products
+701,22,4,1814.25,5,3,1,Promising,Suggest related products
+1996,22,5,5430.55,5,3,3,Promising,Suggest related products
+737,21,4,3147.67,5,3,2,Promising,Suggest related products
+1112,21,15,32915.72,5,5,5,Best,Loyalty reward
+1780,21,10,20315.82,5,5,5,Best,Loyalty reward
+320,20,4,2561.26,5,3,2,Promising,Suggest related products
+514,20,17,42879.01,5,5,5,Best,Loyalty reward
+523,20,7,3194.24,5,4,2,Promising,Suggest related products
+581,20,7,5705.79,5,4,3,Promising,Suggest related products
+684,20,6,7702.07,5,4,4,Promising,Suggest related products
+1162,20,6,5827.48,5,4,3,Promising,Suggest related products
+42,19,5,1753.07,5,3,1,Promising,Suggest related products
+196,19,11,12892.74,5,5,5,Promising,Suggest related products
+259,19,8,6643.04,5,4,3,Promising,Suggest related products
+804,19,21,76676.08,5,5,5,Best,Loyalty reward
+1907,19,5,14158.22,5,3,5,Promising,Suggest related products
+475,18,32,128087.3,5,5,5,Best,Loyalty reward
+670,18,14,15623.59,5,5,5,Best,Loyalty reward
+1697,18,2,2104.12,5,2,2,Promising,Suggest related products
+1328,17,3,2941.94,5,2,2,Promising,Suggest related products
+1565,17,7,16131.83,5,4,5,Promising,Suggest related products
+1766,17,7,7781.26,5,4,4,Promising,Suggest related products
+319,16,8,5801.04,5,4,3,Promising,Suggest related products
+545,16,4,1455.7,5,3,1,Promising,Suggest related products
+984,16,5,6709.27,5,3,3,Promising,Suggest related products
+1184,16,18,28785.14,5,5,5,Best,Loyalty reward
+367,15,8,2845.97,5,4,2,Promising,Suggest related products
+809,14,7,5693.57,5,4,3,Promising,Suggest related products
+1127,14,15,78016.83,5,5,5,Best,Loyalty reward
+1132,14,3,1943.32,5,2,2,Promising,Suggest related products
+1664,14,7,12470.9,5,4,4,Promising,Suggest related products
+1929,14,15,18846.43,5,5,5,Best,Loyalty reward
+67,13,17,10384.06,5,5,4,Best,Loyalty reward
+198,13,3,1070.6,5,2,1,Promising,Suggest related products
+527,13,11,4881.07,5,5,3,Promising,Suggest related products
+1273,13,22,28361.17,5,5,5,Best,Loyalty reward
+1650,13,16,6225.98,5,5,3,Promising,Suggest related products
+1321,12,9,5005.89,5,5,3,Promising,Suggest related products
+1446,12,6,8723.4,5,4,4,Promising,Suggest related products
+576,11,8,9139.16,5,4,4,Promising,Suggest related products
+747,11,9,8505.39,5,4,4,Promising,Suggest related products
+1288,11,9,11480.66,5,5,4,Promising,Suggest related products
+1626,11,5,3246.43,5,3,2,Promising,Suggest related products
+1884,11,7,10368.72,5,4,4,Promising,Suggest related products
+965,10,7,5891.51,5,4,3,Promising,Suggest related products
+971,10,6,2736.07,5,4,2,Promising,Suggest related products
+983,10,2,3842.66,5,2,3,Promising,Suggest related products
+1028,10,6,4242.46,5,4,3,Promising,Suggest related products
+1434,10,14,10664.58,5,5,4,Promising,Suggest related products
+1135,8,5,6317.77,5,3,3,Promising,Suggest related products
+413,7,14,24518.02,5,5,5,Best,Loyalty reward
+532,7,6,4980.23,5,4,3,Promising,Suggest related products
+757,7,5,4670.8,5,3,3,Promising,Suggest related products
+1941,7,2,821.19,5,2,1,Promising,Suggest related products
+1230,5,14,43995.97,5,5,5,Best,Loyalty reward
+56,4,1,1374.09,5,1,1,Promising,Suggest related products
+1182,4,15,15040.19,5,5,5,Promising,Suggest related products
+151,3,31,80870.86,5,5,5,Best,Loyalty reward
+585,3,24,23203.47,5,5,5,Best,Loyalty reward
+591,3,13,28158.34,5,5,5,Promising,Suggest related products
+1282,3,26,52101.94,5,5,5,Best,Loyalty reward
+207,1,10,5263.12,5,5,3,Promising,Suggest related products
